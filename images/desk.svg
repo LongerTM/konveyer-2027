@@ -1,0 +1,58 @@
+<svg style="width:100%;height:auto;display:block" viewBox="0 0 420 310" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <circle cx="336" cy="78" r="62" fill="#FFC83D"/>
+  <path d="M22 86 Q24 44 66 40 Q112 36 122 76 Q128 116 88 124 Q40 132 26 106 Z" fill="#B9F1D2"/>
+  <!-- человек -->
+  <g>
+    <path d="M140 214 Q140 132 204 130 Q268 132 268 214 Z" fill="#23A86B" stroke="#1E1A4B" stroke-width="4.5"/>
+    <path d="M150 200 H258" stroke="#1E1A4B" stroke-width="3.6" stroke-dasharray="10 8" opacity=".45"/>
+    <circle cx="204" cy="86" r="40" fill="#FFD3B0" stroke="#1E1A4B" stroke-width="4.5"/>
+    <path d="M162 84 Q158 36 206 34 Q258 36 248 88 Q238 62 220 62 Q196 48 176 68 Q166 76 162 84 Z" fill="#1E1A4B"/>
+    <circle cx="190" cy="88" r="13" fill="none" stroke="#1E1A4B" stroke-width="3.4"/>
+    <circle cx="220" cy="88" r="13" fill="none" stroke="#1E1A4B" stroke-width="3.4"/>
+    <path d="M203 88 H207" stroke="#1E1A4B" stroke-width="3.4"/>
+    <circle cx="190" cy="89" r="3.6" fill="#1E1A4B"/>
+    <circle cx="220" cy="89" r="3.6" fill="#1E1A4B"/>
+    <path d="M194 106 Q204 114 214 106" stroke="#1E1A4B" stroke-width="3.8" stroke-linecap="round"/>
+    <circle cx="168" cy="104" r="6" fill="#FFB3C7" opacity=".8"/>
+    <circle cx="240" cy="104" r="6" fill="#FFB3C7" opacity=".8"/>
+  </g>
+  <!-- стол -->
+  <rect x="22" y="238" width="376" height="18" rx="8" fill="#FFC83D" stroke="#1E1A4B" stroke-width="4.5"/>
+  <path d="M48 256 V300 M372 256 V300" stroke="#1E1A4B" stroke-width="10" stroke-linecap="round"/>
+  <!-- ноутбук -->
+  <g>
+    <rect x="136" y="142" width="136" height="92" rx="10" fill="#1E1A4B" stroke="#1E1A4B" stroke-width="4.5"/>
+    <rect x="146" y="152" width="116" height="72" rx="5" fill="#BFD9FF"/>
+    <rect x="156" y="160" width="46" height="56" rx="8" fill="#FFFFFF" stroke="#1E1A4B" stroke-width="3"/>
+    <rect x="163" y="167" width="32" height="22" rx="4" fill="#B9F1D2" stroke="#1E1A4B" stroke-width="2.4"/>
+    <path d="M163 199 H191 M163 206 H182" stroke="#1E1A4B" stroke-width="3.6" stroke-linecap="round"/>
+    <path d="M212 164 H252 M212 174 H246 M212 184 H252 M212 194 H236" stroke="#1E1A4B" stroke-width="3.4" stroke-linecap="round" opacity=".8"/>
+    <rect x="212" y="204" width="44" height="13" rx="6.5" fill="#FF5C3E" stroke="#1E1A4B" stroke-width="2.8"/>
+    <path d="M108 236 H300 L288 224 H120 Z" fill="#FFFFFF" stroke="#1E1A4B" stroke-width="4.5" stroke-linejoin="round"/>
+  </g>
+  <!-- кружка -->
+  <g>
+    <rect x="304" y="196" width="42" height="42" rx="9" fill="#FF5C3E" stroke="#1E1A4B" stroke-width="4.5"/>
+    <path d="M346 206 Q366 208 362 224 Q358 234 346 232" stroke="#1E1A4B" stroke-width="8" stroke-linecap="round"/>
+    <path d="M316 184 Q308 174 318 166 M330 184 Q322 174 332 166" stroke="#1E1A4B" stroke-width="3.6" stroke-linecap="round"/>
+  </g>
+  <!-- блокнот и карандаш -->
+  <g transform="rotate(-6 78 226)">
+    <rect x="46" y="200" width="66" height="42" rx="6" fill="#FFFFFF" stroke="#1E1A4B" stroke-width="4"/>
+    <path d="M56 212 H100 M56 222 H88" stroke="#1E1A4B" stroke-width="3.4" stroke-linecap="round"/>
+  </g>
+  <g transform="rotate(28 118 238)">
+    <rect x="110" y="196" width="13" height="58" rx="3" fill="#7547F5" stroke="#1E1A4B" stroke-width="3.8"/>
+    <path d="M110 254 L116.5 268 L123 254 Z" fill="#FFD3B0" stroke="#1E1A4B" stroke-width="3.8" stroke-linejoin="round"/>
+  </g>
+  <!-- растение -->
+  <g>
+    <path d="M360 222 Q372 198 356 186 Q344 204 360 222 Z" fill="#23A86B" stroke="#1E1A4B" stroke-width="3.6"/>
+    <path d="M376 218 Q390 198 404 206 Q396 228 376 218 Z" fill="#B9F1D2" stroke="#1E1A4B" stroke-width="3.6"/>
+    <path d="M368 194 Q370 180 380 176" stroke="#1E1A4B" stroke-width="3.6" stroke-linecap="round"/>
+    <path d="M350 232 H398 L391 262 H357 Z" fill="#FF8A1F" stroke="#1E1A4B" stroke-width="4.5" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(36 34) scale(0.9)"><path d="M14 1 Q16.34 11.66 27 14 Q16.34 16.34 14 27 Q11.66 16.34 1 14 Q11.66 11.66 14 1 Z" fill="#FFC83D" stroke="#1E1A4B" stroke-width="2.6" stroke-linejoin="round" transform="rotate(0 14 14)"/><path d="M42 -3 Q43.26 2.74 49 4 Q43.26 5.26 42 11 Q40.74 5.26 35 4 Q40.74 2.74 42 -3 Z" fill="#FF5C3E" stroke="#1E1A4B" stroke-width="2.2" stroke-linejoin="round" transform="rotate(0 42 4)"/><path d="M40 28 Q41.08 32.92 46 34 Q41.08 35.08 40 40 Q38.92 35.08 34 34 Q38.92 32.92 40 28 Z" fill="#23A86B" stroke="#1E1A4B" stroke-width="2.2" stroke-linejoin="round" transform="rotate(0 40 34)"/></g>
+  <path d="M300 17 Q301.98 26.02 311 28 Q301.98 29.98 300 39 Q298.02 29.98 289 28 Q298.02 26.02 300 17 Z" fill="#FF5C3E" stroke="#1E1A4B" stroke-width="2.6" stroke-linejoin="round" transform="rotate(0 300 28)"/>
+  <path d="M392 113 Q393.62 120.38 401 122 Q393.62 123.62 392 131 Q390.38 123.62 383 122 Q390.38 120.38 392 113 Z" fill="#7547F5" stroke="#1E1A4B" stroke-width="2.4" stroke-linejoin="round" transform="rotate(0 392 122)"/>
+</svg>

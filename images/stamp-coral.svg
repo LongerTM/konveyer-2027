@@ -1,0 +1,10 @@
+<svg style="width:100%;height:auto;display:block" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <defs><path id="stamp-web1" d="M90 90 m-64 0 a64 64 0 1 1 128 0 a64 64 0 1 1 -128 0"/></defs>
+  <circle cx="90" cy="90" r="84" fill="none" stroke="#FF5C3E" stroke-width="4.5"/>
+  <circle cx="90" cy="90" r="56" fill="none" stroke="#FF5C3E" stroke-width="2.6" stroke-dasharray="4 5"/>
+  <text font-family="Unbounded, sans-serif" font-weight="800" font-size="12.6" letter-spacing="2.4" fill="#FF5C3E">
+    <textPath href="#stamp-web1" startOffset="0">СДЕЛАНО ВРУЧНУЮ • ЦЕХ 27 • </textPath>
+  </text>
+  <polygon points="90.0 64.0 95.8 78.0 110.9 79.2 99.4 89.1 102.9 103.8 90.0 95.9 77.1 103.8 80.6 89.1 69.1 79.2 84.2 78.0" fill="#FF5C3E" stroke="#FF5C3E" stroke-width="0" stroke-linejoin="round"/>
+  <path d="M70 108 Q90 122 110 108" stroke="#FF5C3E" stroke-width="4" stroke-linecap="round"/>
+</svg>

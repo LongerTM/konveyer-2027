@@ -1,0 +1,29 @@
+<svg style="width:100%;height:auto;display:block" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <circle cx="110" cy="112" r="92" fill="#B9F1D2"/>
+  <circle cx="110" cy="112" r="92" fill="none" stroke="#1E1A4B" stroke-width="4" stroke-dasharray="3 10"/>
+  <path d="M110 66 V34" stroke="#1E1A4B" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="110" cy="28" r="11" fill="#FFC83D" stroke="#1E1A4B" stroke-width="4"/>
+  <rect x="56" y="66" width="108" height="86" rx="28" fill="#3F7BFF" stroke="#1E1A4B" stroke-width="5"/>
+  <rect x="42" y="92" width="14" height="34" rx="7" fill="#FFC83D" stroke="#1E1A4B" stroke-width="4"/>
+  <rect x="164" y="92" width="14" height="34" rx="7" fill="#FFC83D" stroke="#1E1A4B" stroke-width="4"/>
+  <circle cx="88" cy="102" r="15" fill="#FFFFFF" stroke="#1E1A4B" stroke-width="4"/>
+  <circle cx="132" cy="102" r="15" fill="#FFFFFF" stroke="#1E1A4B" stroke-width="4"/>
+  <circle cx="92" cy="105" r="6" fill="#1E1A4B"/>
+  <circle cx="136" cy="105" r="6" fill="#1E1A4B"/>
+  <path d="M92 130 Q110 144 128 130" stroke="#1E1A4B" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M84 68 Q110 52 136 68" stroke="#1E1A4B" stroke-width="4" stroke-linecap="round" opacity=".35"/>
+  <!-- рука с карандашом -->
+  <path d="M160 142 Q186 146 190 170" stroke="#1E1A4B" stroke-width="16" stroke-linecap="round"/>
+  <path d="M160 142 Q186 146 190 170" stroke="#3F7BFF" stroke-width="9" stroke-linecap="round"/>
+  <g transform="rotate(-32 190 170)">
+    <rect x="182" y="146" width="16" height="52" rx="3" fill="#FFC83D" stroke="#1E1A4B" stroke-width="4"/>
+    <path d="M182 198 L190 216 L198 198 Z" fill="#FFD3B0" stroke="#1E1A4B" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="182" y="142" width="16" height="10" rx="3" fill="#FF5C3E" stroke="#1E1A4B" stroke-width="4"/>
+  </g>
+  <!-- листок-черновик -->
+  <g transform="rotate(-8 62 176)">
+    <rect x="24" y="150" width="78" height="58" rx="8" fill="#FFFFFF" stroke="#1E1A4B" stroke-width="4"/>
+    <path d="M36 166 H88 M36 178 H80 M36 190 H66" stroke="#1E1A4B" stroke-width="3.6" stroke-linecap="round" opacity=".7"/>
+  </g>
+  <g transform="translate(144 18) scale(0.8)"><path d="M14 1 Q16.34 11.66 27 14 Q16.34 16.34 14 27 Q11.66 16.34 1 14 Q11.66 11.66 14 1 Z" fill="#FFC83D" stroke="#1E1A4B" stroke-width="2.6" stroke-linejoin="round" transform="rotate(0 14 14)"/><path d="M42 -3 Q43.26 2.74 49 4 Q43.26 5.26 42 11 Q40.74 5.26 35 4 Q40.74 2.74 42 -3 Z" fill="#FF5C3E" stroke="#1E1A4B" stroke-width="2.2" stroke-linejoin="round" transform="rotate(0 42 4)"/><path d="M40 28 Q41.08 32.92 46 34 Q41.08 35.08 40 40 Q38.92 35.08 34 34 Q38.92 32.92 40 28 Z" fill="#23A86B" stroke="#1E1A4B" stroke-width="2.2" stroke-linejoin="round" transform="rotate(0 40 34)"/></g>
+</svg>

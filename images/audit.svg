@@ -1,0 +1,42 @@
+<svg style="width:100%;height:auto;display:block" viewBox="0 0 420 310" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <circle cx="82" cy="238" r="64" fill="#B9F1D2"/>
+  <path d="M270 26 Q318 4 360 30 Q400 56 384 96 Q362 130 316 112 Q274 94 270 26 Z" fill="#FFC83D"/>
+  <!-- планшет -->
+  <g transform="rotate(-3 164 160)">
+    <rect x="62" y="40" width="204" height="244" rx="20" fill="#3F7BFF" stroke="#1E1A4B" stroke-width="5"/>
+    <rect x="82" y="66" width="164" height="200" rx="10" fill="#FFFFFF" stroke="#1E1A4B" stroke-width="4.5"/>
+    <rect x="126" y="28" width="76" height="34" rx="12" fill="#FFC83D" stroke="#1E1A4B" stroke-width="4.5"/>
+    <circle cx="164" cy="45" r="8" fill="#FFFFFF" stroke="#1E1A4B" stroke-width="3.6"/>
+    <g stroke="#1E1A4B" stroke-width="4" stroke-linejoin="round">
+      <rect x="98" y="86" width="26" height="26" rx="7" fill="#B9F1D2"/>
+      <rect x="98" y="130" width="26" height="26" rx="7" fill="#FFFFFF"/>
+      <rect x="98" y="174" width="26" height="26" rx="7" fill="#B9F1D2"/>
+      <rect x="98" y="218" width="26" height="26" rx="7" fill="#FFFFFF"/>
+    </g>
+    <path d="M104 99 L110 106 L120 92 M104 187 L110 194 L120 180" stroke="#FF5C3E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M138 94 H226 M138 106 H204 M138 138 H216 M138 150 H194 M138 182 H224 M138 194 H200 M138 226 H210" stroke="#1E1A4B" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+  </g>
+  <!-- будильник справа -->
+  <g transform="rotate(7 322 128)">
+    <path d="M282 84 Q280 62 302 64 L314 84" fill="#FF5C3E" stroke="#1E1A4B" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M362 84 Q364 62 342 64 L330 84" fill="#FF5C3E" stroke="#1E1A4B" stroke-width="4.5" stroke-linejoin="round"/>
+    <circle cx="322" cy="128" r="52" fill="#FFC83D" stroke="#1E1A4B" stroke-width="5"/>
+    <circle cx="322" cy="128" r="40" fill="#FFFFFF" stroke="#1E1A4B" stroke-width="3.6"/>
+    <path d="M322 128 V100 M322 128 L342 138" stroke="#1E1A4B" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="322" cy="128" r="5" fill="#FF5C3E" stroke="#1E1A4B" stroke-width="2.6"/>
+    <path d="M300 128 H306 M338 128 H344 M322 106 V112 M322 144 V150" stroke="#1E1A4B" stroke-width="3" stroke-linecap="round"/>
+    <path d="M292 176 L282 190 M352 176 L362 190" stroke="#1E1A4B" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <!-- лупа -->
+  <g>
+    <circle cx="286" cy="228" r="48" fill="#BFD9FF" fill-opacity=".92" stroke="#1E1A4B" stroke-width="5"/>
+    <circle cx="286" cy="228" r="36" fill="none" stroke="#1E1A4B" stroke-width="2.8" stroke-dasharray="4 7" opacity=".6"/>
+    <path d="M321 264 L364 300" stroke="#1E1A4B" stroke-width="16" stroke-linecap="round"/>
+    <path d="M321 264 L364 300" stroke="#FF5C3E" stroke-width="8" stroke-linecap="round"/>
+    <polygon points="286.0 208.0 291.3 220.7 305.0 221.8 294.6 230.8 297.8 244.2 286.0 237.0 274.2 244.2 277.4 230.8 267.0 221.8 280.7 220.7" fill="#FFC83D" stroke="#1E1A4B" stroke-width="3.2" stroke-linejoin="round"/>
+    <path d="M268 208 Q262 194 276 190" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity=".85"/>
+  </g>
+  <g transform="translate(24 60) scale(0.9)"><path d="M14 1 Q16.34 11.66 27 14 Q16.34 16.34 14 27 Q11.66 16.34 1 14 Q11.66 11.66 14 1 Z" fill="#FFC83D" stroke="#1E1A4B" stroke-width="2.6" stroke-linejoin="round" transform="rotate(0 14 14)"/><path d="M42 -3 Q43.26 2.74 49 4 Q43.26 5.26 42 11 Q40.74 5.26 35 4 Q40.74 2.74 42 -3 Z" fill="#FF5C3E" stroke="#1E1A4B" stroke-width="2.2" stroke-linejoin="round" transform="rotate(0 42 4)"/><path d="M40 28 Q41.08 32.92 46 34 Q41.08 35.08 40 40 Q38.92 35.08 34 34 Q38.92 32.92 40 28 Z" fill="#23A86B" stroke="#1E1A4B" stroke-width="2.2" stroke-linejoin="round" transform="rotate(0 40 34)"/></g>
+  <path d="M366 31 Q367.98 40.02 377 42 Q367.98 43.98 366 53 Q364.02 43.98 355 42 Q364.02 40.02 366 31 Z" fill="#FF5C3E" stroke="#1E1A4B" stroke-width="2.6" stroke-linejoin="round" transform="rotate(0 366 42)"/>
+  <path d="M36 141 Q37.62 148.38 45 150 Q37.62 151.62 36 159 Q34.38 151.62 27 150 Q34.38 148.38 36 141 Z" fill="#7547F5" stroke="#1E1A4B" stroke-width="2.4" stroke-linejoin="round" transform="rotate(0 36 150)"/>
+</svg>
