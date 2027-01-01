@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Как проверить карточку товара на Wildberries за 30 минут: чек-лист из 24 пунктов | Цех карточек</title>
+<meta name="description" content="Пошаговый аудит карточки Wildberries: заголовок, первое фото, инфографика, описание, цена и отзывы. 24 пункта на 30 минут, бесплатный мини-чек-лист и 5 промптов для нейросети.">
+<link rel="canonical" href="https://longertm.github.io/konveyer-2027/kak-proverit-kartochku-wb.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Цех карточек">
+<meta property="og:title" content="Как проверить карточку товара на Wildberries за 30 минут: чек-лист из 24 пунктов">
+<meta property="og:description" content="24 пункта по шести зонам карточки: заголовок, фото, инфографика, описание, цена, отзывы. Бесплатный мини-чек-лист и 5 промптов.">
+<meta property="og:url" content="https://longertm.github.io/konveyer-2027/kak-proverit-kartochku-wb.html">
+<meta property="og:image" content="https://longertm.github.io/konveyer-2027/images/cover_1280x720.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FFF4DF">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts/Unbounded.css">
+<link rel="stylesheet" href="fonts/GolosText.css">
+<link rel="stylesheet" href="styles.css">
+<style>
+.art-hero{padding:46px 0 28px}
+.art-hero .crumbs{font-size:13px;color:var(--muted);margin-bottom:18px}
+.art-hero .crumbs a{color:var(--muted);text-decoration:none;border-bottom:1px dashed rgba(111,103,134,.5)}
+.art-hero .crumbs a:hover{color:var(--navy)}
+.art-hero h1{font-size:clamp(30px,4.6vw,58px);max-width:980px;margin:14px 0 18px}
+.art-hero .lead{font-size:clamp(17px,1.6vw,21px);color:var(--ink);max-width:820px}
+.art-layout{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:38px;align-items:start;padding-bottom:70px}
+.art-body{min-width:0}
+.art-body section{margin:34px 0}
+.art-body h2{font-size:clamp(25px,3vw,38px);margin:0 0 12px}
+.art-body h3{font-size:clamp(19px,2vw,24px);margin:24px 0 8px}
+.art-body p{font-size:17px;line-height:1.62;color:var(--ink);margin:10px 0}
+.art-body ul,.art-body ol{margin:10px 0 10px 22px;font-size:17px;line-height:1.62;color:var(--ink)}
+.art-body li{margin:8px 0}
+.art-body li b{color:var(--navy)}
+.art-note{background:var(--white);border:2.5px solid var(--navy);border-radius:18px;box-shadow:var(--shadow);padding:18px 20px;margin:18px 0}
+.art-note.mint{background:var(--mint)}
+.art-note.yellow{background:#FFE9A8}
+.art-sum{background:var(--white);border:2.5px solid var(--navy);border-radius:18px;box-shadow:var(--shadow);padding:20px 22px;margin:18px 0}
+.art-sum h3{margin-top:0}
+.art-sum li{margin:9px 0}
+.art-cta{background:var(--navy);color:#fff;border-radius:22px;padding:26px 26px 24px;margin:34px 0;box-shadow:var(--shadow-lg)}
+.art-cta h2{color:#fff;font-size:clamp(23px,2.6vw,34px);margin-bottom:10px}
+.art-cta p{color:#E7E3FF;margin:8px 0 16px}
+.art-cta .btn{margin:6px 8px 6px 0}
+.art-side{position:sticky;top:96px;display:grid;gap:18px}
+.side-card{background:var(--white);border:2.5px solid var(--navy);border-radius:18px;box-shadow:var(--shadow);padding:18px 18px 16px}
+.side-card h3{font-family:var(--head);font-size:18px;line-height:1.2;margin-bottom:8px}
+.side-card p{font-size:14.5px;line-height:1.5;color:var(--ink);margin-bottom:12px}
+.side-card .btn{width:100%;justify-content:center;text-align:center}
+.side-card small{display:block;color:var(--muted);font-size:12.5px;margin-top:9px}
+.side-list{list-style:none;margin:0;padding:0;font-size:14px}
+.side-list li{margin:7px 0}
+.side-list a{color:var(--ink);text-decoration:none;border-bottom:1px dashed rgba(30,26,75,.35)}
+.side-list a:hover{color:var(--navy)}
+.check-list{list-style:none;margin:14px 0;padding:0}
+.check-list li{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;background:var(--paper);border:2px solid rgba(30,26,75,.15);border-radius:12px;margin:8px 0;font-size:16.5px;line-height:1.45}
+.check-list li::before{content:"";flex:0 0 20px;height:20px;margin-top:2px;border-radius:6px;border:2.4px solid var(--navy);background:#fff}
+.faq-block details{background:var(--white);border:2.5px solid var(--navy);border-radius:16px;box-shadow:var(--shadow);padding:14px 18px;margin:10px 0}
+.faq-block summary{cursor:pointer;font-family:var(--head);font-weight:700;font-size:17px;list-style:none}
+.faq-block summary::-webkit-details-marker{display:none}
+.faq-block details p{font-size:16px;margin-top:8px}
+@media(max-width:980px){.art-layout{grid-template-columns:1fr}.art-side{position:static;order:-1}}
+@media(max-width:640px){.art-hero{padding-top:28px}.art-body p,.art-body ul,.art-body ol{font-size:16px}}
+footer.site-footer .foot-top{border-top:2.5px solid var(--navy)}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "Как проверить карточку товара на Wildberries за 30 минут: чек-лист из 24 пунктов",
+ "description": "Пошаговый аудит карточки Wildberries по шести зонам: заголовок, первое фото, инфографика, описание, цена, отзывы. 24 пункта на 30 минут.",
+ "image": "https://longertm.github.io/konveyer-2027/images/cover_1280x720.png",
+ "datePublished": "2027-01-01",
+ "dateModified": "2027-01-01",
+ "inLanguage": "ru",
+ "author": {"@type": "Organization", "name": "Цех карточек"},
+ "publisher": {"@type": "Organization", "name": "Цех карточек"},
+ "mainEntityOfPage": "https://longertm.github.io/konveyer-2027/kak-proverit-kartochku-wb.html"
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {"@type":"Question","name":"Сколько времени занимает аудит карточки?","acceptedAnswer":{"@type":"Answer","text":"Спокойный проход по 24 пунктам занимает 30–40 минут, если под рукой открыта карточка и отзывы конкурентов. Первый раз можно пройти быстрее: достаточно честно ответить «да/нет» по каждому пункту."}},
+  {"@type":"Question","name":"Нужны ли платные сервисы для проверки?","acceptedAnswer":{"@type":"Answer","text":"Нет. Для базового аудита хватает самой карточки, поиска площадки и отзывов покупателей. Платные сервисы аналитики помогают глубже, но начать можно без них."}},
+  {"@type":"Question","name":"Что исправлять первым, если провалов много?","acceptedAnswer":{"@type":"Answer","text":"Сначала заголовок и первое фото: они влияют на клик из выдачи. Затем описание и характеристики, потом цену и отзывы."}},
+  {"@type":"Question","name":"Гарантирует ли аудит рост продаж?","acceptedAnswer":{"@type":"Answer","text":"Нет. Чек-лист помогает найти слабые места и навести порядок в карточке, но продажи зависят также от спроса, цены, рекламы и конкурентов. Это независимый материал, не официальный документ Wildberries."}}
+ ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+ <div class="wrap">
+  <a class="logo" href="index.html" aria-label="Цех карточек, на главную">
+   <span class="mark">27</span>
+   <span class="lt">Цех карточек<small>набор для продавцов WB и Ozon</small></span>
+  </a>
+  <nav class="nav" aria-label="Основная навигация">
+   <a href="index.html#demo">Демо</a>
+   <a href="index.html#inside">Что внутри</a>
+   <a href="index.html#faq">Вопросы</a>
+   <a class="btn small" href="https://t.me/longerTM?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%BD%D0%B0%D0%B1%D0%BE%D1%80%20%C2%AB%D0%9A%D0%BE%D0%BD%D0%B2%D0%B5%D0%B9%D0%B5%D1%80%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%87%D0%B5%D0%BA%202027%C2%BB%20%D0%B7%D0%B0%20660%20%E2%82%BD." target="_blank" rel="noopener">Забрать за 660 ₽</a>
+  </nav>
+ </div>
+</header>
+
+<main class="wrap">
+ <div class="art-hero">
+  <div class="crumbs"><a href="index.html">Главная</a> · Статьи · Аудит карточки WB</div>
+  <span class="eyebrow">чек-лист аудита</span>
+  <h1>Как проверить карточку товара на Wildberries за 30 минут</h1>
+  <p class="lead">Карточка может быть красивой и всё равно не продавать: покупатель не понимает выгоду за первую секунду, не находит ответ на вопрос или уходит к конкуренту с более понятной ценой. Ниже спокойный чек-лист из 24 пунктов по шести зонам. Проходи по порядку, отмечай «да/нет» и исправляй сначала провалы в первых трёх блоках.</p>
+ </div>
+
+ <div class="art-layout">
+  <article class="art-body">
+   <div class="art-note yellow">
+    <b>Как пользоваться:</b> открой свою карточку в приложении Wildberries на телефоне (так видит её покупатель) и отвечай на пункты честно. Если «нет» больше трёх раз, начни с блоков 1–3.
+   </div>
+
+   <section id="title">
+    <h2>1. Заголовок: 4 пункта</h2>
+    <ul>
+     <li><b>Главный запрос покупателя стоит в начале.</b> Если убрать первые два слова, смысл не должен теряться. «Новинка 2027» или название бренда в начале работают хуже, чем «Термокружка 500 мл».</li>
+     <li><b>Заголовок читается за секунду.</b> Без лишних «/», «|», капса и повторов одного слова.</li>
+     <li><b>Длина в пределах лимита площадки.</b> Для Wildberries это 60 знаков, но лимиты меняются: сверься с кабинетом перед правкой.</li>
+     <li><b>Есть тип, важный признак и цифра-факт:</b> объём, количество, материал, размер. Покупатель понимает, что это за товар, не открывая карточку.</li>
+    </ul>
+    <div class="art-note">
+     <b>Мини-задание.</b> Выпиши 3–5 формулировок, которыми люди ищут твой товар, и сверь их с подсказками поиска Wildberries. Если главного запроса нет в заголовке, перепиши первые слова.
+    </div>
+   </section>
+
+   <section id="photo">
+    <h2>2. Первое фото: 4 пункта</h2>
+    <ul>
+     <li><b>Товар крупно и понятен без подписи.</b> Основной объект занимает большую часть кадра.</li>
+     <li><b>Выгода читается за 2–5 слов:</b> «500 мл», «2 в 1», «на 12 часов», «-40%».</li>
+     <li><b>Нет визуального мусора:</b> мелкого текста, водяных знаков, рамок, коллажа из шести сцен.</li>
+     <li><b>Фото отличается от соседей по выдаче.</b> Открой поиск по своему запросу и сравни: если твоя картинка сливается с десятью другими, меняй ракурс или фон.</li>
+    </ul>
+   </section>
+
+   <section id="gallery">
+    <h2>3. Инфографика и галерея: 4 пункта</h2>
+    <ul>
+     <li><b>Вторая и третья карточки объясняют «почему купить»:</b> размеры, комплект, сценарий использования.</li>
+     <li><b>Есть фото товара в руке или в интерьере</b>, чтобы чувствовался масштаб.</li>
+     <li><b>Инфографика не дублирует заголовок и не противоречит описанию.</b> Цифры и обещания совпадают.</li>
+     <li><b>Все изображения в одном стиле и читаются без увеличения.</b> Проверь на телефоне, а не на большом мониторе.</li>
+    </ul>
+    <div class="art-note">
+     <b>Скелет галереи:</b> фото товара → выгода → размеры → комплект → сценарий. Пять кадров, каждый отвечает на один вопрос покупателя.
+    </div>
+   </section>
+
+   <section id="description">
+    <h2>4. Описание и характеристики: 4 пункта</h2>
+    <ul>
+     <li><b>Первые 2–3 предложения объясняют, для кого и зачем товар.</b> Покупатель не должен читать полотно, чтобы понять суть.</li>
+     <li><b>Характеристики заполнены полностью.</b> По ним работают фильтры, а пустое поле = потерянный показ.</li>
+     <li><b>Ключевые слова вписаны естественно</b>, без простыни «купить, недорого, Москва».</li>
+     <li><b>Описание отвечает на 3 частых вопроса</b> из отзывов и вопросов конкурентов.</li>
+    </ul>
+   </section>
+
+   <section id="price">
+    <h2>5. Цена, скидка и акции: 4 пункта</h2>
+    <ul>
+     <li><b>Цена с учётом комиссии, логистики, эквайринга и налога даёт плюс.</b> Если нет, скидка уже не спасёт.</li>
+     <li><b>Скидка не съедает маржу.</b> Посчитай три сценария: 5%, 15%, 30%.</li>
+     <li><b>Цена ниже рынка только с понятной причиной</b>, которая видна в карточке.</li>
+     <li><b>Акции и промокоды посчитаны заранее.</b> «Скидка ради скидки» уменьшает прибыль без роста заказов.</li>
+    </ul>
+    <div class="art-note mint">
+     <b>Мини-задание.</b> Посчитай юнит-экономику на своём товаре: закупка, комиссия, логистика, реклама, налог. В калькуляторе из набора это 11 листов и три сценария цены.
+    </div>
+   </section>
+
+   <section id="reviews">
+    <h2>6. Отзывы, вопросы и рейтинг: 4 пункта</h2>
+    <ul>
+     <li><b>На новые вопросы отвечаешь в течение дня.</b> Быстрый ответ снимает сомнения у следующих покупателей.</li>
+     <li><b>Негативные отзывы отработаны:</b> извинение, решение, факт. Без споров и эмоций.</li>
+     <li><b>Частые вопросы перенесены в описание и инфографику.</b> Тогда они перестают повторяться.</li>
+     <li><b>Рейтинг не просел из-за старых отзывов:</b> проверь динамику за последние 30 дней.</li>
+    </ul>
+   </section>
+
+   <section id="mini">
+    <h2>Мини-чек-лист из 10 пунктов</h2>
+    <p>Быстрая версия на каждый день: пройди перед запуском рекламы или сменой цены.</p>
+    <ul class="check-list">
+     <li>Главный запрос в первых словах заголовка</li>
+     <li>Заголовок в пределах лимита площадки</li>
+     <li>Товар занимает большую часть первого фото</li>
+     <li>Выгода на первом фото читается с телефона</li>
+     <li>Галерея объясняет размеры и комплект</li>
+     <li>Характеристики заполнены полностью</li>
+     <li>Описание отвечает на 3 вопроса покупателей</li>
+     <li>Юнит-экономика положительная при скидке 15%</li>
+     <li>Все новые вопросы закрыты ответами</li>
+     <li>Карточка выглядит в одном стиле на телефоне</li>
+    </ul>
+   </section>
+
+   <div class="art-cta" id="demo">
+    <h2>Что дальше: бесплатно попробовать и посчитать</h2>
+    <p>В бесплатной демо-версии: 5 промптов из 60 для нейросети и мини-чек-лист из 10 пунктов (PDF, 7 страниц). Поможет переписать заголовок, описание и инфографику без «нейросетевого» мусора.</p>
+    <a class="btn mint" href="free/konveyer-2027-demo.pdf" download>Скачать демо бесплатно</a>
+    <a class="btn coral" href="https://t.me/longerTM?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%BD%D0%B0%D0%B1%D0%BE%D1%80%20%C2%AB%D0%9A%D0%BE%D0%BD%D0%B2%D0%B5%D0%B9%D0%B5%D1%80%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%87%D0%B5%D0%BA%202027%C2%BB%20%D0%B7%D0%B0%20660%20%E2%82%BD." target="_blank" rel="noopener">Забрать набор за 660 ₽</a>
+    <p style="margin-top:12px;font-size:14.5px;color:#CFC8F5">Полный набор: 60 промптов (PDF, 41 стр.), калькулятор юнит-экономики (Excel, 11 листов) и чек-лист аудита на 24 пункта. Оплата по СБП, файлы приходят в Telegram.</p>
+   </div>
+
+   <section id="faq" class="faq-block">
+    <h2>Частые вопросы</h2>
+    <details>
+     <summary>Сколько времени занимает аудит карточки?</summary>
+     <p>Спокойный проход по 24 пунктам занимает 30–40 минут, если под рукой открыты карточка и отзывы конкурентов. В первый раз можно ответить только «да/нет» по каждому пункту и уже увидеть слабые места.</p>
+    </details>
+    <details>
+     <summary>Нужны ли платные сервисы для проверки?</summary>
+     <p>Нет. Для базового аудита хватает самой карточки, поиска площадки и отзывов. Платные сервисы аналитики помогают глубже, но начать можно без них.</p>
+    </details>
+    <details>
+     <summary>Что исправлять первым, если провалов много?</summary>
+     <p>Сначала заголовок и первое фото: они влияют на клик из выдачи. Затем описание и характеристики, потом цену и отзывы.</p>
+    </details>
+    <details>
+     <summary>Гарантирует ли аудит рост продаж?</summary>
+     <p>Нет. Чек-лист помогает найти слабые места и навести порядок в карточке, но продажи зависят также от спроса, цены, рекламы и конкурентов. Это независимый материал, не официальный документ Wildberries.</p>
+    </details>
+   </section>
+  </article>
+
+  <aside class="art-side">
+   <div class="side-card">
+    <h3>Бесплатная демо-версия</h3>
+    <p>5 промптов из 60 и мини-чек-лист на 10 пунктов. PDF, 7 страниц.</p>
+    <a class="btn mint" href="free/konveyer-2027-demo.pdf" download>Скачать демо</a>
+    <small>Без регистрации и почты</small>
+   </div>
+   <div class="side-card">
+    <h3>Конвейер карточек 2027</h3>
+    <p>60 промптов для нейросети, калькулятор юнит-экономики на 11 листов и чек-лист аудита на 24 пункта.</p>
+    <a class="btn coral" href="https://t.me/longerTM?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%BD%D0%B0%D0%B1%D0%BE%D1%80%20%C2%AB%D0%9A%D0%BE%D0%BD%D0%B2%D0%B5%D0%B9%D0%B5%D1%80%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%87%D0%B5%D0%BA%202027%C2%BB%20%D0%B7%D0%B0%20660%20%E2%82%BD." target="_blank" rel="noopener">Забрать за 660 ₽</a>
+    <small>Оплата по СБП, файлы в Telegram</small>
+   </div>
+   <div class="side-card">
+    <h3>Разделы статьи</h3>
+    <ul class="side-list">
+     <li><a href="#title">Заголовок</a></li>
+     <li><a href="#photo">Первое фото</a></li>
+     <li><a href="#gallery">Инфографика и галерея</a></li>
+     <li><a href="#description">Описание</a></li>
+     <li><a href="#price">Цена и скидки</a></li>
+     <li><a href="#reviews">Отзывы и вопросы</a></li>
+     <li><a href="#mini">Мини-чек-лист</a></li>
+    </ul>
+   </div>
+  </aside>
+ </div>
+</main>
+
+<footer class="site-footer">
+ <div class="wrap">
+  <div class="foot-top">
+   <a class="logo" href="index.html" aria-label="Цех карточек, на главную">
+    <span class="mark">27</span>
+    <span class="lt">Цех карточек<small>издание 2027</small></span>
+   </a>
+   <nav class="foot-links" aria-label="Навигация в подвале">
+    <a href="index.html#demo">Демо</a>
+    <a href="index.html#inside">Что внутри</a>
+    <a href="index.html#handmade">Кто делал</a>
+    <a href="index.html#faq">Вопросы</a>
+    <a href="kak-proverit-kartochku-wb.html">Статья: аудит карточки</a>
+    <a href="https://t.me/tsekh_kartochek" target="_blank" rel="noopener">Telegram-канал</a>
+   </nav>
+  </div>
+  <p class="disclaimer">Цифровой товар. Цифры комиссий, тарифов и примеры расчетов условные, даны для обучения; актуальные значения проверяй в личном кабинете и правилах площадок. Использование промптов не гарантирует рост продаж. Независимый продукт: не является официальным материалом Wildberries или Ozon и не одобрен ими. Личная лицензия: пользуйся сам, перепродавать файлы нельзя.</p>
+  <div class="copyright"><span>© 2027 Цех карточек</span><span>Конвейер карточек 2027 · личная лицензия v1.0</span></div>
+ </div>
+</footer>
+</body>
+</html>
