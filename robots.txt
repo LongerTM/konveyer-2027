@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://longertm.github.io/konveyer-2027/sitemap.xml

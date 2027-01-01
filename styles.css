@@ -533,7 +533,7 @@ dialog.lightbox .lb-close:hover{background:var(--yellow);color:var(--navy)}
 
 /* ================= FREE DEMO ================= */
 .btn.mint{background:var(--mint)}
-.section.demo{padding-top:8px}
+.section.demo{padding-top:64px}
 .demo-box{
   display:grid;grid-template-columns:minmax(0,1.2fr) minmax(250px,.8fr);gap:38px;align-items:center;
   background:#fff;border:3px solid var(--navy);border-radius:28px;padding:38px 42px;
