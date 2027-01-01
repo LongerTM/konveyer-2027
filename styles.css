@@ -386,9 +386,19 @@ h3{font-size:clamp(21px,2.2vw,29px);line-height:1.12}
   background:var(--coral);border:5px solid var(--cream);border-radius:26px;padding:16px 26px 13px;
   box-shadow:9px 9px 0 #000;transform:rotate(-2deg);text-shadow:4px 4px 0 var(--navy);white-space:nowrap;
 }
+.price-badge{display:flex;flex-direction:column;align-items:flex-start;gap:2px}
+.old-price{
+  display:inline-flex;align-items:center;gap:7px;margin-left:10px;
+  font-family:var(--head);font-weight:800;font-size:16px;color:var(--cream);
+  transform:rotate(-2deg);white-space:nowrap;
+}
+.old-price s{
+  font-size:28px;font-weight:900;color:var(--yellow);text-decoration:line-through;
+  text-decoration-color:var(--coral);text-decoration-thickness:3px;text-decoration-skip-ink:none;
+}
 .price-side{font-size:16px;line-height:1.4;color:var(--lav);max-width:270px}
 .price-side b{display:block;font-family:var(--head);font-weight:900;font-size:20px;color:#fff;margin-bottom:3px}
-.price-side .stk{margin-top:10px;background:var(--mint);color:var(--navy);font-size:12.5px;padding:9px 12px 8px;box-shadow:3px 3px 0 #000;white-space:normal}
+.price-side .stk{display:table;margin-top:10px;background:var(--mint);color:var(--navy);font-size:12.5px;padding:9px 12px 8px;box-shadow:3px 3px 0 #000;white-space:normal}
 .offer-includes{list-style:none;margin-top:26px;display:grid;gap:9px}
 .offer-includes li{display:flex;gap:11px;align-items:flex-start;font-size:16.5px;color:var(--cream)}
 .offer-includes li svg{width:21px;height:21px;flex:0 0 auto;margin-top:1px}
@@ -512,6 +522,7 @@ dialog.lightbox .lb-close:hover{background:var(--yellow);color:var(--navy)}
   .mobile-cta .mc-price{line-height:1}
   .mobile-cta .mc-price b{display:block;font-family:var(--head);font-weight:900;font-size:21px;color:var(--navy)}
   .mobile-cta .mc-price small{display:block;font-size:11px;color:var(--muted);margin-top:3px}
+  .mobile-cta .mc-price small s{color:var(--muted);text-decoration-color:var(--coral);text-decoration-thickness:2px}
   .mobile-cta .btn{margin-left:auto;padding:13px 18px 12px;font-size:14px;box-shadow:4px 4px 0 var(--navy)}
   .site-footer{padding-bottom:96px}
   dialog.lightbox{padding:8px}
