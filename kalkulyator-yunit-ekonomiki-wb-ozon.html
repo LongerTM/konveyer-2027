@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <title>Калькулятор юнит-экономики Wildberries и Ozon онлайн — бесплатно</title>
+ <meta name="description" content="Бесплатный онлайн-калькулятор юнит-экономики для Wildberries и Ozon. Введи цену, себестоимость, комиссию, логистику и рекламу — увидишь прибыль с продажи, маржу, безубыточную цену и прибыль с учётом выкупа.">
+ <link rel="canonical" href="https://longertm.github.io/konveyer-2027/kalkulyator-yunit-ekonomiki-wb-ozon.html">
+ <meta property="og:type" content="website">
+ <meta property="og:title" content="Калькулятор юнит-экономики WB и Ozon — бесплатно">
+ <meta property="og:description" content="Посчитай прибыль с продажи, маржу и безубыточную цену до скидки. Без регистрации.">
+ <meta property="og:url" content="https://longertm.github.io/konveyer-2027/kalkulyator-yunit-ekonomiki-wb-ozon.html">
+ <meta property="og:image" content="https://longertm.github.io/konveyer-2027/images/cover_1280x720.png">
+ <meta name="theme-color" content="#FFF4DF">
+ <link rel="icon" href="favicon.svg" type="image/svg+xml">
+ <link rel="stylesheet" href="fonts/Unbounded.css">
+ <link rel="stylesheet" href="fonts/GolosText.css">
+ <link rel="stylesheet" href="styles.css">
+ <style>
+  /* Страница калькулятора: свои стили, чтобы не ломать лендинг */
+  .calc-page { background: var(--cream); }
+  .calc-hero { padding: 44px 0 18px; }
+  .calc-hero h1 { font-size: clamp(34px, 4.6vw, 58px); line-height: 1.02; letter-spacing: -.02em; max-width: 15ch; margin: 0; }
+  .calc-hero .lead { margin-top: 16px; max-width: 58ch; }
+  .calc-crumbs { font-size: 14px; color: var(--muted); margin: 0 0 18px; }
+  .calc-crumbs a { color: var(--navy); text-decoration: underline; text-underline-offset: 3px; }
+  .calc-hero-note { display: inline-flex; align-items: center; gap: 8px; margin-top: 16px; background: var(--yellow); border: 2px solid var(--navy); border-radius: 999px; padding: 7px 14px; font-size: 14px; font-weight: 700; color: var(--navy); }
+
+  .calc-tool { padding: 20px 0 64px; }
+  .calc-grid { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr); gap: 26px; align-items: start; }
+  .calc-form-card, .calc-result-card { border-radius: 24px; border: 2px solid var(--navy); }
+  .calc-form-card { background: var(--white); padding: 24px; box-shadow: 6px 6px 0 var(--navy); }
+  .calc-form-card h2 { font-size: 24px; margin: 0 0 4px; color: var(--navy); }
+  .calc-form-card .form-note { margin: 0 0 18px; font-size: 14px; color: var(--muted); }
+  .calc-fieldset { border: 0; padding: 0; margin: 0 0 18px; }
+  .calc-fieldset legend { font-weight: 800; color: var(--navy); font-size: 15px; padding: 0; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }
+  .calc-fieldset legend::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--blue); display: inline-block; }
+  .calc-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 14px; }
+  .calc-field { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
+  .calc-field label { font-size: 14px; font-weight: 700; color: var(--navy); line-height: 1.25; }
+  .calc-field .hint { font-size: 12px; font-weight: 500; color: var(--muted); line-height: 1.25; }
+  .calc-input-wrap { position: relative; }
+  .calc-input-wrap input { width: 100%; font-family: inherit; font-size: 17px; font-weight: 700; color: var(--navy); background: var(--cream); border: 2px solid var(--navy); border-radius: 12px; padding: 10px 40px 10px 12px; line-height: 1.2; transition: background .15s, box-shadow .15s; }
+  .calc-input-wrap input:hover { background: #FFF7E9; }
+  .calc-input-wrap input:focus { outline: none; background: var(--white); box-shadow: 0 0 0 4px rgba(59,108,255,.3); }
+  .calc-input-wrap .unit { position: absolute; right: 12px; top: 50%; transform: translateY(-50%); font-size: 14px; font-weight: 700; color: var(--muted); pointer-events: none; }
+  .calc-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 4px; }
+  .calc-reset { font-family: inherit; font-size: 14px; font-weight: 700; color: var(--navy); background: transparent; border: 2px solid var(--navy); border-radius: 12px; padding: 10px 16px; cursor: pointer; }
+  .calc-reset:hover { background: var(--cream); }
+  .calc-reset:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+  .calc-form-card .fine { margin: 14px 0 0; }
+
+  .calc-result-card { background: var(--navy); color: var(--cream); padding: 24px; position: sticky; top: 96px; box-shadow: 6px 6px 0 var(--blue); }
+  .calc-result-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  .calc-result-label { font-size: 14px; font-weight: 600; color: #D9D7EC; margin: 0; }
+  .calc-status { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 800; border-radius: 999px; padding: 6px 12px; background: var(--mint); color: var(--navy); border: 2px solid var(--navy); white-space: nowrap; }
+  .calc-status.bad { background: #FFB4A6; }
+  .calc-status.warn { background: var(--yellow); }
+  .calc-big { margin: 14px 0 2px; font-size: clamp(42px, 5vw, 58px); font-weight: 900; line-height: 1; letter-spacing: -.03em; color: var(--yellow); overflow-wrap: anywhere; }
+  .calc-big.bad { color: #FFB4A6; }
+  .calc-big-sub { margin: 0; font-size: 14px; color: #D9D7EC; }
+  .calc-metrics { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 20px 0 0; }
+  .calc-metric { background: rgba(255,255,255,.08); border: 1.5px solid rgba(255,255,255,.22); border-radius: 14px; padding: 12px 13px; min-width: 0; }
+  .calc-metric dt { font-size: 12px; font-weight: 600; color: #D9D7EC; margin: 0 0 5px; line-height: 1.25; }
+  .calc-metric dd { margin: 0; font-size: 21px; font-weight: 800; color: #fff; line-height: 1.1; overflow-wrap: anywhere; }
+  .calc-metric dd.bad { color: #FFB4A6; }
+  .calc-metric dd.good { color: #B8F5C9; }
+  .calc-result-note { margin: 16px 0 0; font-size: 13px; line-height: 1.45; color: #D9D7EC; }
+  .calc-result-cta { margin-top: 18px; padding-top: 18px; border-top: 1.5px solid rgba(255,255,255,.2); }
+  .calc-result-cta .btn { width: 100%; justify-content: center; white-space: normal; text-align: center; line-height: 1.2; }
+  .calc-result-cta .links { margin-top: 10px; font-size: 13px; color: #D9D7EC; display: flex; flex-wrap: wrap; gap: 6px 14px; }
+  .calc-result-cta .links a { color: var(--yellow); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+  .calc-guarantee { margin: 12px 0 0; font-size: 13px; color: #D9D7EC; }
+  .calc-guarantee b { color: #fff; }
+
+  .calc-explain { padding: 60px 0 10px; }
+  .calc-explain h2 { margin: 0 0 14px; font-size: clamp(28px, 3.2vw, 40px); line-height: 1.06; color: var(--navy); }
+  .calc-explain h3 { font-size: 20px; margin: 26px 0 8px; color: var(--navy); }
+  .calc-explain p { max-width: 72ch; }
+  .calc-defs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 28px; margin: 22px 0 0; padding: 0; list-style: none; }
+  .calc-defs li { background: var(--white); border: 2px solid var(--navy); border-radius: 16px; padding: 16px 18px; }
+  .calc-defs b { display: block; font-size: 17px; color: var(--navy); margin-bottom: 4px; }
+  .calc-defs span { font-size: 15px; color: var(--ink); line-height: 1.45; }
+  .calc-formula { background: var(--white); border: 2px solid var(--navy); border-radius: 16px; padding: 16px 18px; margin: 18px 0 0; font-size: 16px; font-weight: 700; color: var(--navy); line-height: 1.5; overflow-x: auto; }
+  .calc-formula code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 14px; font-weight: 600; white-space: normal; }
+  .calc-list { margin: 12px 0 0; padding: 0; list-style: none; display: grid; gap: 8px; max-width: 72ch; }
+  .calc-list li { position: relative; padding-left: 22px; color: var(--ink); line-height: 1.45; }
+  .calc-list li::before { content: "—"; position: absolute; left: 0; color: var(--coral); font-weight: 800; }
+  .calc-links { display: flex; flex-wrap: wrap; gap: 12px 20px; margin-top: 18px; font-weight: 700; }
+  .calc-links a { color: var(--blue); text-decoration: underline; text-underline-offset: 3px; }
+  .calc-faq { padding: 46px 0 70px; }
+  .calc-faq h2 { margin: 0 0 16px; font-size: clamp(28px, 3.2vw, 40px); line-height: 1.06; color: var(--navy); }
+  .calc-faq details { background: var(--white); border: 2px solid var(--navy); border-radius: 14px; padding: 0 18px; margin-bottom: 10px; }
+  .calc-faq summary { cursor: pointer; font-weight: 800; color: var(--navy); padding: 15px 0; list-style: none; display: flex; justify-content: space-between; gap: 16px; align-items: center; }
+  .calc-faq summary::-webkit-details-marker { display: none; }
+  .calc-faq summary::after { content: "+"; font-size: 24px; line-height: 1; font-weight: 700; color: var(--blue); flex: 0 0 auto; }
+  .calc-faq details[open] summary::after { content: "−"; }
+  .calc-faq details p { margin: 0 0 16px; color: var(--ink); line-height: 1.5; max-width: 76ch; }
+
+  .calc-promo { padding: 0 0 72px; }
+  .calc-promo-box { background: var(--navy); color: var(--cream); border-radius: 24px; border: 2px solid var(--navy); box-shadow: 8px 8px 0 var(--blue); padding: clamp(24px, 4vw, 42px); display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); gap: 24px; align-items: center; }
+  .calc-promo-box h2 { color: var(--cream); margin: 0 0 12px; font-size: clamp(26px, 3vw, 38px); line-height: 1.06; }
+  .calc-promo-box h2 .hl { color: var(--yellow); }
+  .calc-promo-box p { color: #E6E4F2; margin: 0 0 10px; max-width: 56ch; }
+  .calc-promo-box .price-row { display: flex; align-items: baseline; gap: 10px; margin: 14px 0 4px; flex-wrap: wrap; }
+  .calc-promo-box .price-now { font-size: 38px; font-weight: 900; color: var(--yellow); line-height: 1; }
+  .calc-promo-box .price-old { font-size: 18px; color: #D9D7EC; text-decoration: line-through; }
+  .calc-promo-box .price-note { font-size: 13px; color: #D9D7EC; margin: 0; }
+  .calc-promo-actions { display: flex; flex-direction: column; gap: 10px; }
+  .calc-promo-actions .btn { justify-content: center; white-space: normal; text-align: center; line-height: 1.2; }
+  .calc-promo-actions .btn { color: var(--navy); }
+  .calc-promo-actions .small { color: #D9D7EC; text-align: center; margin: 2px 0 0; font-size: 13px; }
+
+  @media (max-width: 900px) {
+   .calc-grid { grid-template-columns: 1fr; }
+   .calc-result-card { position: static; }
+   .calc-promo-box { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 560px) {
+   .calc-hero { padding: 28px 0 10px; }
+   .calc-form-card, .calc-result-card { padding: 18px; box-shadow: 4px 4px 0 var(--navy); }
+   .calc-result-card { box-shadow: 4px 4px 0 var(--blue); }
+   .calc-fields { grid-template-columns: 1fr; }
+   .calc-defs { grid-template-columns: 1fr; }
+   .calc-metrics { gap: 10px; }
+   .calc-metric dd { font-size: 19px; }
+   .calc-promo-box { box-shadow: 5px 5px 0 var(--blue); }
+  }
+ </style>
+ <script type="application/ld+json">
+ {
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Калькулятор юнит-экономики Wildberries и Ozon",
+  "url": "https://longertm.github.io/konveyer-2027/kalkulyator-yunit-ekonomiki-wb-ozon.html",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "ru",
+  "isAccessibleForFree": true,
+  "description": "Бесплатный онлайн-калькулятор юнит-экономики для продавцов Wildberries и Ozon: прибыль с продажи, маржа, безубыточная цена и максимальная себестоимость.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "RUB" }
+ }
+ </script>
+ <script type="application/ld+json">
+ {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+   { "@type": "Question", "name": "Калькулятор юнит-экономики бесплатный?", "acceptedAnswer": { "@type": "Answer", "text": "Да, онлайн-калькулятор бесплатный и работает без регистрации. Данные никуда не отправляются и считаются прямо в браузере." } },
+   { "@type": "Question", "name": "Какие ставки подставлять в калькулятор?", "acceptedAnswer": { "@type": "Answer", "text": "Берите комиссию, логистику, эквайринг и налог из личного кабинета и своей налоговой системы. В примере стоят условные значения: 18% комиссия, 80 ₽ логистика, 1,5% эквайринг, 5% реклама, 6% налог." } },
+   { "@type": "Question", "name": "Что такое прибыль с учётом выкупа?", "acceptedAnswer": { "@type": "Answer", "text": "Это средний результат на один заказ с учётом того, что часть товаров вернут. Если выкуп 70%, то прибыль с выкупленного заказа умножается на 0,7, а из результата вычитаются расходы на возвраты: доля возвратов 30% умножается на стоимость возврата." } },
+   { "@type": "Question", "name": "Калькулятор учитывает хранение, штрафы и НДС?", "acceptedAnswer": { "@type": "Answer", "text": "Нет, онлайн-калькулятор упрощённый: он не учитывает хранение, утилизацию, штрафы, индивидуальные тарифы и НДС. Эти расходы добавьте отдельно или используйте полный Excel-калькулятор из набора «Конвейер карточек 2027»." } },
+   { "@type": "Question", "name": "Почему прибыль с продажи и прибыль с учётом выкупа отличаются?", "acceptedAnswer": { "@type": "Answer", "text": "Прибыль с продажи считается для выкупленного товара. Прибыль с учётом выкупа показывает средний результат на один заказ: часть заказов возвращается, и на возврат тоже тратятся деньги." } }
+  ]
+ }
+ </script>
+</head>
+<body class="calc-page">
+<header class="site-header">
+ <div class="wrap">
+  <a class="logo" href="index.html" aria-label="Цех карточек, на главную">
+   <span class="mark">27</span>
+   <span class="lt">Цех карточек<small>набор для продавцов WB и Ozon</small></span>
+  </a>
+  <nav class="nav" aria-label="Основная навигация">
+   <a href="index.html#demo">Демо</a>
+   <a href="index.html#inside">Что внутри</a>
+   <a href="kak-proverit-kartochku-wb.html">Аудит карточки</a>
+   <a href="index.html#faq">Вопросы</a>
+   <a class="btn small" href="https://t.me/longerTM?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%BD%D0%B0%D0%B1%D0%BE%D1%80%20%C2%AB%D0%9A%D0%BE%D0%BD%D0%B2%D0%B5%D0%B9%D0%B5%D1%80%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%87%D0%B5%D0%BA%202027%C2%BB%20%D0%B7%D0%B0%20299%20%E2%82%BD." target="_blank" rel="noopener">Забрать за 299 ₽</a>
+  </nav>
+ </div>
+</header>
+
+<main id="main">
+ <section class="calc-hero">
+  <div class="wrap">
+   <p class="calc-crumbs"><a href="index.html">Главная</a> · Калькулятор юнит-экономики</p>
+   <h1>Калькулятор <span class="hl">юнит-экономики</span> WB и Ozon</h1>
+   <p class="lead">Вбей цену, себестоимость и ставки — увидишь прибыль с продажи, маржу, безубыточную цену и сколько останется с учётом выкупа. Бесплатно, без регистрации.</p>
+   <div class="calc-hero-note">Считает прямо в браузере · данные никуда не уходят</div>
+  </div>
+ </section>
+
+ <section class="calc-tool" aria-label="Онлайн-калькулятор">
+  <div class="wrap">
+   <div class="calc-grid">
+    <form class="calc-form-card" id="calcForm" novalidate>
+     <h2>Твои цифры</h2>
+     <p class="form-note">Поля уже заполнены примером. Меняй значения — результат пересчитается сразу.</p>
+
+     <fieldset class="calc-fieldset">
+      <legend>Цена и товар</legend>
+      <div class="calc-fields">
+       <div class="calc-field">
+        <label for="price">Цена для покупателя</label>
+        <div class="calc-input-wrap"><input id="price" name="price" type="number" inputmode="decimal" min="0" step="0.01" value="1290" aria-describedby="priceHint"><span class="unit">₽</span></div>
+       </div>
+       <div class="calc-field">
+        <label for="cost">Себестоимость</label>
+        <div class="calc-input-wrap"><input id="cost" name="cost" type="number" inputmode="decimal" min="0" step="0.01" value="420" aria-describedby="costHint"><span class="unit">₽</span></div>
+       </div>
+      </div>
+     </fieldset>
+
+     <fieldset class="calc-fieldset">
+      <legend>Расходы на продажу</legend>
+      <div class="calc-fields">
+       <div class="calc-field">
+        <label for="commission">Комиссия площадки</label>
+        <div class="calc-input-wrap"><input id="commission" name="commission" type="number" inputmode="decimal" min="0" max="100" step="0.01" value="18"><span class="unit">%</span></div>
+       </div>
+       <div class="calc-field">
+        <label for="logistics">Логистика</label>
+        <div class="calc-input-wrap"><input id="logistics" name="logistics" type="number" inputmode="decimal" min="0" step="0.01" value="80"><span class="unit">₽</span></div>
+       </div>
+       <div class="calc-field">
+        <label for="acquiring">Эквайринг</label>
+        <div class="calc-input-wrap"><input id="acquiring" name="acquiring" type="number" inputmode="decimal" min="0" max="100" step="0.01" value="1.5"><span class="unit">%</span></div>
+       </div>
+       <div class="calc-field">
+        <label for="ad">Реклама / ДРР</label>
+        <div class="calc-input-wrap"><input id="ad" name="ad" type="number" inputmode="decimal" min="0" max="100" step="0.01" value="5"><span class="unit">%</span></div>
+       </div>
+       <div class="calc-field">
+        <label for="tax">Налог</label>
+        <div class="calc-input-wrap"><input id="tax" name="tax" type="number" inputmode="decimal" min="0" max="100" step="0.01" value="6"><span class="unit">%</span></div>
+       </div>
+      </div>
+     </fieldset>
+
+     <fieldset class="calc-fieldset">
+      <legend>Выкуп и возвраты</legend>
+      <div class="calc-fields">
+       <div class="calc-field">
+        <label for="buyout">Доля выкупа</label>
+        <div class="calc-input-wrap"><input id="buyout" name="buyout" type="number" inputmode="decimal" min="0" max="100" step="0.1" value="70"><span class="unit">%</span></div>
+       </div>
+       <div class="calc-field">
+        <label for="returnCost">Расход на возврат</label>
+        <div class="calc-input-wrap"><input id="returnCost" name="returnCost" type="number" inputmode="decimal" min="0" step="0.01" value="100"><span class="unit">₽</span></div>
+       </div>
+      </div>
+     </fieldset>
+
+     <div class="calc-actions">
+      <button class="calc-reset" type="button" id="calcReset">Сбросить пример</button>
+     </div>
+     <p class="small fine">Это упрощённый расчёт: без хранения, штрафов, утилизации и НДС. Ставки бери из личного кабинета и своей налоговой системы.</p>
+    </form>
+
+    <aside class="calc-result-card" aria-live="polite" aria-atomic="true">
+     <div class="calc-result-top">
+      <p class="calc-result-label">Прибыль с одной продажи</p>
+      <span class="calc-status" id="calcStatus">Прибыльно</span>
+     </div>
+     <div class="calc-big" id="outProfit">396,55 ₽</div>
+     <p class="calc-big-sub" id="outProfitSub">если товар выкупили</p>
+
+     <dl class="calc-metrics">
+      <div class="calc-metric"><dt>Маржа с продажи</dt><dd id="outMargin">30,7%</dd></div>
+      <div class="calc-metric"><dt>Прибыль с учётом выкупа</dt><dd id="outExpected" class="good">247,59 ₽</dd></div>
+      <div class="calc-metric"><dt>Безубыточная цена</dt><dd id="outBreakEven">719,42 ₽</dd></div>
+      <div class="calc-metric"><dt>Максимальная себестоимость</dt><dd id="outMaxCost">816,55 ₽</dd></div>
+     </dl>
+     <p class="calc-result-note" id="outNote">Цена, с которой ты не уходишь в минус, и потолок себестоимости, если хочешь сохранить прибыль.</p>
+
+     <div class="calc-result-cta">
+      <a class="btn" href="https://t.me/longerTM?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%BD%D0%B0%D0%B1%D0%BE%D1%80%20%C2%AB%D0%9A%D0%BE%D0%BD%D0%B2%D0%B5%D0%B9%D0%B5%D1%80%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%87%D0%B5%D0%BA%202027%C2%BB%20%D0%B7%D0%B0%20299%20%E2%82%BD." target="_blank" rel="noopener">Excel-калькулятор за 299 ₽</a>
+      <div class="links">
+       <a href="free/konveyer-2027-demo.pdf" target="_blank" rel="noopener">Скачать демо бесплатно</a>
+       <a href="#faq">Вопросы</a>
+      </div>
+      <p class="calc-guarantee"><b>Гарантия:</b> файлы не откроются — верну деньги.</p>
+     </div>
+    </aside>
+   </div>
+  </div>
+ </section>
+
+ <section class="calc-explain">
+  <div class="wrap">
+   <span class="eyebrow blue">Как читать результат</span>
+   <h2>Что показывают цифры</h2>
+   <p>Калькулятор отвечает на четыре вопроса: сколько ты зарабатываешь с выкупленного заказа, какая у тебя маржа, с какой цены начинается безубыточность и какую максимальную себестоимость можно себе позволить при текущих ставках.</p>
+   <ul class="calc-defs">
+    <li><b>Прибыль с продажи</b><span>Цена минус себестоимость, логистика и все процентные расходы. Это деньги, которые остаются с одного выкупленного товара.</span></li>
+    <li><b>Маржа с продажи</b><span>Прибыль, делённая на цену. Показывает, какая доля выручки остаётся у тебя после расходов.</span></li>
+    <li><b>Безубыточная цена</b><span>Минимальная цена, при которой ты не теряешь деньги на выкупленном товаре при текущих расходах.</span></li>
+    <li><b>Максимальная себестоимость</b><span>Сколько ты можешь заплатить за товар, чтобы при этой цене ещё оставаться в плюсе.</span></li>
+   </ul>
+
+   <h3>Формула, по которой считает калькулятор</h3>
+   <div class="calc-formula"><code>Прибыль с продажи = Цена − Себестоимость − Цена × (Комиссия + Эквайринг + Реклама + Налог) / 100 − Логистика</code></div>
+   <div class="calc-formula"><code>Прибыль с учётом выкупа = Прибыль с продажи × Доля выкупа / 100 − (100 − Доля выкупа) / 100 × Расход на возврат</code></div>
+   <p style="margin-top:12px">Проценты вводятся как числа: 18% — это «18», а не «0,18». Доля выкупа 70% — это «70».</p>
+
+   <h3>Что калькулятор не учитывает</h3>
+   <ul class="calc-list">
+    <li>Платное хранение, утилизацию и штрафы площадки.</li>
+    <li>Индивидуальные тарифы, скидки и изменения комиссии по категории.</li>
+    <li>НДС, если твоя налоговая система его предполагает.</li>
+    <li>Сезонные колебания цены и разные ставки логистики по габаритам.</li>
+   </ul>
+   <p>Поэтому перед решением сверяй ставки с личным кабинетом и добавляй постоянные расходы отдельно. Для полного расчёта в Excel с отдельными листами WB и Ozon, скидками, ДРР, возвратами и налогами есть готовый файл в наборе «Конвейер карточек 2027».</p>
+   <div class="calc-links">
+    <a href="stati/kak-poschitat-yunit-ekonomiku-wb-ozon.html">Как посчитать юнит-экономику: пример с цифрами</a>
+    <a href="kak-proverit-kartochku-wb.html">Чек-лист аудита карточки</a>
+   </div>
+  </div>
+ </section>
+
+ <section class="calc-faq" id="faq">
+  <div class="wrap">
+   <h2>Частые вопросы</h2>
+   <details open>
+    <summary>Калькулятор юнит-экономики бесплатный?</summary>
+    <p>Да, онлайн-калькулятор бесплатный и работает без регистрации. Данные никуда не отправляются и считаются прямо в браузере.</p>
+   </details>
+   <details>
+    <summary>Какие ставки подставлять в калькулятор?</summary>
+    <p>Берите комиссию, логистику, эквайринг и налог из личного кабинета и своей налоговой системы. В примере стоят условные значения: 18% комиссия, 80 ₽ логистика, 1,5% эквайринг, 5% реклама, 6% налог.</p>
+   </details>
+   <details>
+    <summary>Что такое прибыль с учётом выкупа?</summary>
+    <p>Это средний результат на один заказ с учётом того, что часть товаров вернут. Если выкуп 70%, то прибыль с выкупленного заказа умножается на 0,7, а из результата вычитаются расходы на возвраты: доля возвратов 30% умножается на стоимость возврата.</p>
+   </details>
+   <details>
+    <summary>Калькулятор учитывает хранение, штрафы и НДС?</summary>
+    <p>Нет, онлайн-калькулятор упрощённый: он не учитывает хранение, утилизацию, штрафы, индивидуальные тарифы и НДС. Эти расходы добавьте отдельно или используйте полный Excel-калькулятор из набора «Конвейер карточек 2027».</p>
+   </details>
+   <details>
+    <summary>Почему прибыль с продажи и прибыль с учётом выкупа отличаются?</summary>
+    <p>Прибыль с продажи считается для выкупленного товара. Прибыль с учётом выкупа показывает средний результат на один заказ: часть заказов возвращается, и на возврат тоже тратятся деньги.</p>
+   </details>
+  </div>
+ </section>
+
+ <section class="calc-promo">
+  <div class="wrap">
+   <div class="calc-promo-box">
+    <div>
+     <h2>Считать в Excel <span class="hl">удобнее</span></h2>
+     <p>В наборе «Конвейер карточек 2027» — Excel-калькулятор на 11 листов: отдельные листы для WB и Ozon, скидки, ДРР, возвраты и налоги. Плюс 60 промптов для нейросети и чек-лист аудита карточки.</p>
+     <div class="price-row"><span class="price-now">299 ₽</span><span class="price-old">490 ₽</span></div>
+     <p class="price-note">Демо из 5 промптов и мини-чек-лист — бесплатно. Гарантия: файлы не откроются — верну деньги.</p>
+    </div>
+    <div class="calc-promo-actions">
+     <a class="btn" href="https://t.me/longerTM?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%BD%D0%B0%D0%B1%D0%BE%D1%80%20%C2%AB%D0%9A%D0%BE%D0%BD%D0%B2%D0%B5%D0%B9%D0%B5%D1%80%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%87%D0%B5%D0%BA%202027%C2%BB%20%D0%B7%D0%B0%20299%20%E2%82%BD." target="_blank" rel="noopener">Забрать набор за 299 ₽</a>
+     <a class="btn cream" href="free/konveyer-2027-demo.pdf" target="_blank" rel="noopener">Сначала скачать демо</a>
+     <p class="small">Оплата в Telegram. Файлы приходят сразу после оплаты.</p>
+    </div>
+   </div>
+  </div>
+ </section>
+</main>
+
+<footer class="site-footer">
+ <div class="wrap">
+  <div class="foot-top">
+   <a class="logo" href="index.html" aria-label="Цех карточек, на главную">
+    <span class="mark">27</span>
+    <span class="lt">Цех карточек<small>издание 2027</small></span>
+   </a>
+   <nav class="foot-links" aria-label="Навигация в подвале">
+    <a href="index.html#demo">Демо</a>
+    <a href="index.html#inside">Что внутри</a>
+    <a href="index.html#gallery">Карусель</a>
+    <a href="index.html#faq">Вопросы</a>
+    <a href="kalkulyator-yunit-ekonomiki-wb-ozon.html">Калькулятор</a>
+    <a href="kak-proverit-kartochku-wb.html">Аудит карточки</a>
+    <a href="stati/kak-poschitat-yunit-ekonomiku-wb-ozon.html">Статья о юнит-экономике</a>
+    <a href="https://t.me/tsekh_kartochek" target="_blank" rel="noopener">Канал</a>
+    <a href="https://t.me/longerTM?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%BD%D0%B0%D0%B1%D0%BE%D1%80%20%C2%AB%D0%9A%D0%BE%D0%BD%D0%B2%D0%B5%D0%B9%D0%B5%D1%80%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%87%D0%B5%D0%BA%202027%C2%BB%20%D0%B7%D0%B0%20299%20%E2%82%BD." target="_blank" rel="noopener">Telegram</a>
+   </nav>
+  </div>
+  <p class="disclaimer">Цифровой товар. Если файлы не открываются, верну оплату. Цифры комиссий, тарифов и примеры расчетов условные, даны для обучения; актуальные значения проверяй в личном кабинете и правилах площадок. Использование промптов не гарантирует рост продаж. Независимый продукт: не является официальным материалом Wildberries или Ozon и не одобрен ими. Личная лицензия: пользуйся сам, перепродавать файлы нельзя.</p>
+  <div class="copyright"><span>© 2027 Цех карточек</span><span>Конвейер карточек 2027 · личная лицензия v1.0</span></div>
+ </div>
+</footer>
+
+<div class="mobile-cta" aria-label="Быстрая покупка">
+ <div class="mc-price"><b>299 ₽</b><small><s>490 ₽</s> · за весь набор</small></div>
+ <a class="btn" href="https://t.me/longerTM?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%BD%D0%B0%D0%B1%D0%BE%D1%80%20%C2%AB%D0%9A%D0%BE%D0%BD%D0%B2%D0%B5%D0%B9%D0%B5%D1%80%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%87%D0%B5%D0%BA%202027%C2%BB%20%D0%B7%D0%B0%20299%20%E2%82%BD." target="_blank" rel="noopener">Забрать в Telegram</a>
+</div>
+
+<script>
+(function () {
+ var DEFAULTS = { price: 1290, cost: 420, commission: 18, logistics: 80, acquiring: 1.5, ad: 5, tax: 6, buyout: 70, returnCost: 100 };
+ var ids = Object.keys(DEFAULTS);
+ var form = document.getElementById('calcForm');
+ if (!form) return;
+ var outProfit = document.getElementById('outProfit');
+ var outProfitSub = document.getElementById('outProfitSub');
+ var outMargin = document.getElementById('outMargin');
+ var outExpected = document.getElementById('outExpected');
+ var outBreakEven = document.getElementById('outBreakEven');
+ var outMaxCost = document.getElementById('outMaxCost');
+ var outNote = document.getElementById('outNote');
+ var statusEl = document.getElementById('calcStatus');
+
+ function num(id) {
+  var el = document.getElementById(id);
+  if (!el) return 0;
+  var v = parseFloat(String(el.value).replace(',', '.'));
+  return isFinite(v) ? v : 0;
+ }
+ function clamp(v, min, max) { return Math.min(Math.max(v, min), max); }
+ function money(v) {
+  if (!isFinite(v)) return '—';
+  var neg = v < 0;
+  var abs = Math.round((Math.abs(v) + 1e-9) * 100) / 100;
+  var s = abs.toLocaleString('ru-RU', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  return (neg ? '−' : '') + s + ' ₽';
+ }
+ function pct(v) {
+  if (!isFinite(v)) return '—';
+  return (v > 0 ? '' : '') + v.toLocaleString('ru-RU', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + '%';
+ }
+ function setStatus(text, cls) {
+  statusEl.textContent = text;
+  statusEl.className = 'calc-status' + (cls ? ' ' + cls : '');
+ }
+ function recalc() {
+  var price = Math.max(0, num('price'));
+  var cost = Math.max(0, num('cost'));
+  var commission = clamp(num('commission'), 0, 100);
+  var logistics = Math.max(0, num('logistics'));
+  var acquiring = clamp(num('acquiring'), 0, 100);
+  var ad = clamp(num('ad'), 0, 100);
+  var tax = clamp(num('tax'), 0, 100);
+  var buyout = clamp(num('buyout'), 0, 100);
+  var returnCost = Math.max(0, num('returnCost'));
+
+  var rate = (commission + acquiring + ad + tax) / 100;
+  var profit = price - cost - price * rate - logistics;
+  var margin = price > 0 ? (profit / price) * 100 : 0;
+  var breakEven = rate < 1 ? (cost + logistics) / (1 - rate) : NaN;
+  var maxCost = price * (1 - rate) - logistics;
+  var expected = (buyout / 100) * profit - ((100 - buyout) / 100) * returnCost;
+
+  outProfit.textContent = money(profit);
+  outProfit.classList.toggle('bad', profit < 0);
+  outMargin.textContent = price > 0 ? pct(margin) : '—';
+  outExpected.textContent = money(expected);
+  outExpected.className = expected < 0 ? 'bad' : 'good';
+  outBreakEven.textContent = money(breakEven);
+  outMaxCost.textContent = money(maxCost);
+
+  if (price <= 0) {
+   setStatus('Введи цену', 'warn');
+   outProfitSub.textContent = 'без цены расчёт не имеет смысла';
+   outNote.textContent = 'Заполни поле «Цена для покупателя», и калькулятор покажет прибыль, маржу и точку безубыточности.';
+  } else if (rate >= 1) {
+   setStatus('Проверь проценты', 'warn');
+   outProfitSub.textContent = 'сумма процентов должна быть меньше 100%';
+   outNote.textContent = 'Комиссия, эквайринг, реклама и налог в сумме дают 100% или больше. Проверь поля: при такой нагрузке прибыли не останется.';
+  } else if (profit > 0 && expected > 0) {
+   setStatus('Прибыльно');
+   outProfitSub.textContent = 'если товар выкупили';
+   outNote.textContent = 'Цена, с которой ты не уходишь в минус, и потолок себестоимости, если хочешь сохранить прибыль.';
+  } else if (profit > 0 && expected <= 0) {
+   setStatus('Риск убытка', 'bad');
+   outProfitSub.textContent = 'с выкупленного заказа, но возвраты съедают прибыль';
+   outNote.textContent = 'С одной продажи ты в плюсе, но с учётом возвратов средний результат на заказ отрицательный. Подними цену, снизь расходы или работай над выкупом.';
+  } else {
+   setStatus('Убыток', 'bad');
+   outProfitSub.textContent = 'с одной продажи';
+   outNote.textContent = 'При текущих цифрах ты теряешь деньги даже на выкупленном товаре. Подними цену, снизь себестоимость или пересмотри расходы.';
+  }
+ }
+
+ ids.forEach(function (id) {
+  var el = document.getElementById(id);
+  if (!el) return;
+  el.addEventListener('input', recalc);
+  el.addEventListener('change', recalc);
+ });
+ form.addEventListener('submit', function (e) { e.preventDefault(); recalc(); });
+ var reset = document.getElementById('calcReset');
+ if (reset) {
+  reset.addEventListener('click', function () {
+   ids.forEach(function (id) {
+    var el = document.getElementById(id);
+    if (el) el.value = DEFAULTS[id];
+   });
+   recalc();
+  });
+ }
+ recalc();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Как посчитать юнит-экономику товара на Wildberries и Ozon: формула и пример | Цех карточек</title>
+<meta name="description" content="Как посчитать юнит-экономику Wildberries и Ozon: прибыль с продажи, маржа, безубыточная цена и прибыль с учётом выкупа. Формулы, пример с цифрами и бесплатный онлайн-калькулятор.">
+<link rel="canonical" href="https://longertm.github.io/konveyer-2027/stati/kak-poschitat-yunit-ekonomiku-wb-ozon.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Цех карточек">
+<meta property="og:title" content="Как посчитать юнит-экономику товара на Wildberries и Ozon: формула и пример">
+<meta property="og:description" content="Формулы прибыли, маржи, безубыточной цены и расчёт с учётом выкупа. Пример с цифрами и бесплатный онлайн-калькулятор.">
+<meta property="og:url" content="https://longertm.github.io/konveyer-2027/stati/kak-poschitat-yunit-ekonomiku-wb-ozon.html">
+<meta property="og:image" content="https://longertm.github.io/konveyer-2027/images/cover_1280x720.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FFF4DF">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../fonts/Unbounded.css">
+<link rel="stylesheet" href="../fonts/GolosText.css">
+<link rel="stylesheet" href="../styles.css">
+<style>
+.art-hero{padding:46px 0 28px}
+.art-hero .crumbs{font-size:13px;color:var(--muted);margin-bottom:18px}
+.art-hero .crumbs a{color:var(--muted);text-decoration:none;border-bottom:1px dashed rgba(111,103,134,.5)}
+.art-hero .crumbs a:hover{color:var(--navy)}
+.art-hero h1{font-size:clamp(30px,4.2vw,52px);max-width:980px;margin:14px 0 18px}
+.art-hero .lead{font-size:clamp(17px,1.6vw,21px);color:var(--ink);max-width:820px}
+.art-layout{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:38px;align-items:start;padding-bottom:70px}
+.art-body{min-width:0}
+.art-body section{margin:34px 0;scroll-margin-top:96px}
+.art-body h2{font-size:clamp(25px,3vw,38px);margin:0 0 12px}
+.art-body h3{font-size:clamp(19px,2vw,24px);margin:24px 0 8px}
+.art-body p{font-size:17px;line-height:1.62;color:var(--ink);margin:10px 0}
+.art-body ul,.art-body ol{margin:10px 0 10px 22px;font-size:17px;line-height:1.62;color:var(--ink)}
+.art-body li{margin:8px 0}
+.art-body li b{color:var(--navy)}
+.art-body a{color:var(--blue);font-weight:600}
+.art-note{background:var(--white);border:2.5px solid var(--navy);border-radius:18px;box-shadow:var(--shadow);padding:18px 20px;margin:18px 0}
+.art-note.mint{background:var(--mint)}
+.art-note.yellow{background:#FFE9A8}
+.art-note p{margin:6px 0}
+.art-formula{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:15.5px;line-height:1.55;font-weight:600;color:var(--navy);background:var(--white);border:2.5px solid var(--navy);border-radius:16px;box-shadow:4px 4px 0 var(--navy);padding:14px 16px;margin:12px 0;overflow-x:auto}
+.art-sum{background:var(--white);border:2.5px solid var(--navy);border-radius:18px;box-shadow:var(--shadow);padding:20px 22px;margin:18px 0}
+.art-sum h3{margin-top:0}
+.art-cta{background:var(--navy);color:#fff;border-radius:22px;padding:26px 26px 24px;margin:34px 0;box-shadow:var(--shadow-lg)}
+.art-cta h2{color:#fff;font-size:clamp(23px,2.6vw,34px);margin-bottom:10px}
+.art-cta p{color:#E7E3FF;margin:8px 0 16px}
+.art-cta .btn{margin:6px 8px 6px 0}
+.art-side{position:sticky;top:96px;display:grid;gap:18px}
+.side-card{background:var(--white);border:2.5px solid var(--navy);border-radius:18px;box-shadow:var(--shadow);padding:18px 18px 16px}
+.side-card h3{font-family:var(--head);font-size:18px;line-height:1.2;margin-bottom:8px}
+.side-card p{font-size:14.5px;line-height:1.5;color:var(--ink);margin-bottom:12px}
+.side-card .btn{width:100%;justify-content:center;text-align:center;white-space:normal;line-height:1.2}
+.side-card small{display:block;color:var(--muted);font-size:12.5px;margin-top:9px}
+.side-list{list-style:none;margin:0;padding:0;font-size:14px}
+.side-list li{margin:7px 0}
+.side-list a{color:var(--ink);text-decoration:none;border-bottom:1px dashed rgba(30,26,75,.35)}
+.side-list a:hover{color:var(--navy)}
+.faq-block details{background:var(--white);border:2.5px solid var(--navy);border-radius:16px;box-shadow:var(--shadow);padding:14px 18px;margin:10px 0}
+.faq-block summary{cursor:pointer;font-family:var(--head);font-weight:700;font-size:17px;list-style:none}
+.faq-block summary::-webkit-details-marker{display:none}
+.faq-block details p{font-size:16px;margin-top:8px}
+@media(max-width:980px){
+ .art-layout{display:flex;flex-direction:column;align-items:stretch;gap:24px}
+ .art-side{display:contents}
+ .art-body{order:0;min-width:0}
+ .art-side .side-card{min-width:0}
+ .art-side .side-card:nth-child(3){order:-1}
+ .art-side .side-card:nth-child(1),.art-side .side-card:nth-child(2){display:none}
+ .side-list li{margin:0}
+ .side-list a{display:block;padding:8px 0}
+}
+@media(max-width:640px){.art-hero{padding-top:28px}.art-body p,.art-body ul,.art-body ol{font-size:16px}.art-cta{padding:22px 18px}.art-cta .btn{width:100%;margin-right:0;white-space:normal;text-align:center;padding-left:14px;padding-right:14px;font-size:clamp(14px,4.3vw,16px)}.art-formula{font-size:14px}}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "Как посчитать юнит-экономику товара на Wildberries и Ozon: формула и пример",
+ "description": "Как посчитать юнит-экономику Wildberries и Ozon: прибыль с продажи, маржа, безубыточная цена и прибыль с учётом выкупа. Формулы и пример с цифрами.",
+ "image": "https://longertm.github.io/konveyer-2027/images/cover_1280x720.png",
+ "datePublished": "2027-01-02",
+ "dateModified": "2027-01-02",
+ "inLanguage": "ru",
+ "author": {"@type": "Organization", "name": "Цех карточек"},
+ "publisher": {"@type": "Organization", "name": "Цех карточек"},
+ "mainEntityOfPage": "https://longertm.github.io/konveyer-2027/stati/kak-poschitat-yunit-ekonomiku-wb-ozon.html"
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {"@type":"Question","name":"Чем юнит-экономика отличается от прибыли магазина?","acceptedAnswer":{"@type":"Answer","text":"Юнит-экономика показывает результат одного товара или заказа. Прибыль магазина складывается из всех товаров, постоянных расходов, налогов и других доходов и расходов."}},
+  {"@type":"Question","name":"Почему Wildberries и Ozon лучше считать отдельно?","acceptedAnswer":{"@type":"Answer","text":"У площадок разные комиссии, логистика, акции и правила возвратов. Один и тот же товар может быть прибыльным на одной площадке и убыточным на другой, поэтому тарифы подставляйте из личного кабинета."}},
+  {"@type":"Question","name":"Какая маржа считается нормальной?","acceptedAnswer":{"@type":"Answer","text":"Универсальной нормы нет. Она зависит от категории, оборачиваемости, доли выкупа и модели бизнеса. Смотрите не на красивый процент, а на то, хватает ли прибыли на обязательные расходы и развитие."}},
+  {"@type":"Question","name":"Что делать, если расчёт получился минусовым?","acceptedAnswer":{"@type":"Answer","text":"Проверьте цену, себестоимость и долю выкупа. Иногда помогает поднять цену, найти поставщика дешевле, уменьшить габариты упаковки или отказаться от товара. Скидка и реклама при отрицательной юнит-экономике только ускоряют убыток."}}
+ ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+ <div class="wrap">
+  <a class="logo" href="../index.html" aria-label="Цех карточек, на главную">
+   <span class="mark">27</span>
+   <span class="lt">Цех карточек<small>набор для продавцов WB и Ozon</small></span>
+  </a>
+  <nav class="nav" aria-label="Основная навигация">
+   <a href="../index.html#demo">Демо</a>
+   <a href="../index.html#inside">Что внутри</a>
+   <a href="../kalkulyator-yunit-ekonomiki-wb-ozon.html">Калькулятор</a>
+   <a href="../kak-proverit-kartochku-wb.html">Аудит карточки</a>
+   <a class="btn small" href="https://t.me/longerTM?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%BD%D0%B0%D0%B1%D0%BE%D1%80%20%C2%AB%D0%9A%D0%BE%D0%BD%D0%B2%D0%B5%D0%B9%D0%B5%D1%80%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%87%D0%B5%D0%BA%202027%C2%BB%20%D0%B7%D0%B0%20299%20%E2%82%BD." target="_blank" rel="noopener">Забрать за 299 ₽</a>
+  </nav>
+ </div>
+</header>
+
+<main class="wrap">
+ <div class="art-hero">
+  <div class="crumbs"><a href="../index.html">Главная</a> · Статьи · Юнит-экономика WB и Ozon</div>
+  <h1>Как посчитать юнит-экономику товара на Wildberries и Ozon</h1>
+  <p class="lead">Карточка может продаваться каждый день, а прибыль не появляться. Причина часто не в рекламе, а в том, что комиссия, логистика, возвраты и налог не сошлись в одной таблице. Разберём, как посчитать юнит-экономику товара, какие формулы использовать и где обычно прячется минус.</p>
+ </div>
+
+ <div class="art-layout">
+  <article class="art-body">
+   <div class="art-note yellow">
+    <b>Коротко:</b> чтобы понять, выгодно ли продавать товар, сложи все процентные расходы в одну ставку и вычти из цены вместе с себестоимостью и логистикой. А затем отдельно проверь, что останется с учётом возвратов. Подставить свои цифры можно в <a href="../kalkulyator-yunit-ekonomiki-wb-ozon.html">бесплатном онлайн-калькуляторе юнит-экономики</a>.
+   </div>
+
+   <section id="what">
+    <h2>Что такое юнит-экономика Wildberries и Ozon</h2>
+    <p>Юнит-экономика показывает, сколько денег остаётся с одной продажи или одного оформленного заказа после переменных расходов. Она отвечает не на вопрос «сколько всего заработал магазин», а на вопрос «выгодно ли продавать этот товар по этой цене». Если каждая единица убыточна, рост оборота только увеличит убыток. Выручка при этом может выглядеть красиво, но сама по себе она ничего не говорит о твоих деньгах.</p>
+    <p>Считать юнит-экономику стоит до закупки партии и до запуска рекламы, а затем пересчитывать, когда меняются тарифы, цена или доля выкупа. Для быстрой проверки используют <a href="../kalkulyator-yunit-ekonomiki-wb-ozon.html">калькулятор юнит-экономики WB/Ozon</a>, но сначала полезно понимать, откуда берутся цифры.</p>
+   </section>
+
+   <section id="data">
+    <h2>Какие данные понадобятся</h2>
+    <p>Чтобы получить честный результат, собери семь показателей по товару:</p>
+    <ul>
+     <li><b>Цена продажи.</b> Сколько реально платит покупатель после скидки. Считать от цены до скидки опасно: можно получить красивую маржу, которой нет.</li>
+     <li><b>Себестоимость.</b> Закупка, упаковка, маркировка и доставка до склада, если ты оплачиваешь её отдельно.</li>
+     <li><b>Комиссия площадки.</b> Процент зависит от категории и площадки. На Wildberries и Ozon он может отличаться, поэтому считай каналы отдельно.</li>
+     <li><b>Логистика.</b> Доставка покупателю, обратная логистика возвратов и платные услуги склада. Цифра зависит от габаритов, склада и тарифа.</li>
+     <li><b>Эквайринг.</b> Обычно от 1 до 1,5% от платежа. Точный процент смотри в кабинете.</li>
+     <li><b>Реклама и ДРР.</b> Доля рекламных расходов в цене. В примере ниже это 5%, но у тебя может быть 3% или 15%.</li>
+     <li><b>Налог и выкуп.</b> Ставка твоего налогового режима и доля заказов, которые покупатели не вернули. Для одежды, обуви и товаров с примеркой доля выкупа особенно важна.</li>
+    </ul>
+    <p>Ставки не стоит брать из статей годичной давности: они меняются. Проверяй комиссию, логистику и эквайринг в личном кабинете на дату расчёта. НДС, если ты его платишь, учитывай отдельно: упрощённый расчёт ниже его не включает.</p>
+   </section>
+
+   <section id="formulas">
+    <h2>Формулы: прибыль, маржа, безубыточность</h2>
+    <p>Обозначим цену как Ц, себестоимость как С, логистику как Л, а сумму процентных ставок как Rate. В Rate входят комиссия, эквайринг, реклама и налог, то есть доля цены, которую забирают эти платежи. Если ставка меняется от заказа к заказу, подставляй среднюю.</p>
+    <div class="art-formula">Прибыль с продажи = Ц − С − (Ц × Rate) − Л</div>
+    <div class="art-formula">Маржа = Прибыль с продажи ÷ Ц × 100%</div>
+    <div class="art-formula">Безубыточная цена = (С + Л) ÷ (1 − Rate)</div>
+    <div class="art-formula">Максимальная себестоимость = Ц × (1 − Rate) − Л</div>
+    <p>Если часть заказов возвращается, одного расчёта мало. Пусть D будет долей выкупа в десятичном виде (70% = 0,7), а Р обозначает потери на одном возврате. Тогда средняя прибыль на оформленный заказ считается так:</p>
+    <div class="art-formula">Прибыль с учётом выкупа = D × Прибыль с продажи − (1 − D) × Р</div>
+    <p>Подставить свои значения и не пересчитывать всё вручную поможет <a href="../kalkulyator-yunit-ekonomiki-wb-ozon.html">бесплатный онлайн-калькулятор юнит-экономики</a>.</p>
+   </section>
+
+   <section id="example">
+    <h2>Пример: как посчитать юнит-экономику товара</h2>
+    <p>Возьмём цену 1290 ₽, себестоимость 420 ₽, комиссию 18%, логистику 80 ₽, эквайринг 1,5%, рекламу и ДРР 5%, налог 6%. Доля выкупа: 70%, обратная логистика по возврату: 100 ₽. Подставь тарифы своей площадки, логика расчёта останется той же.</p>
+    <p>Сначала складываем процентные ставки:</p>
+    <div class="art-formula">Rate = 18% + 1,5% + 5% + 6% = 30,5%, или 0,305</div>
+    <p>Считаем прибыль с одной выкупленной продажи:</p>
+    <div class="art-formula">Прибыль с продажи = 1290 − 420 − 1290 × 0,305 − 80 = 396,55 ₽</div>
+    <p>Маржа: 396,55 ÷ 1290 × 100% = 30,74% ≈ <b>30,7%</b>.</p>
+    <p>Безубыточная цена: (420 + 80) ÷ (1 − 0,305) = 500 ÷ 0,695 = 719,424... ≈ <b>719,42 ₽</b>.</p>
+    <p>Максимальная себестоимость при текущей цене: 1290 × (1 − 0,305) − 80 = 896,55 − 80 = <b>816,55 ₽</b>.</p>
+    <p>Теперь добавим возвраты. Для простоты считаем, что возврат добавляет только 100 ₽ расходов на обратную логистику. Если выкупают 70% заказов, средняя прибыль на один оформленный заказ:</p>
+    <div class="art-formula">0,7 × 396,55 − 0,3 × 100 = 277,585 − 30 = 247,585 ≈ 247,59 ₽</div>
+    <div class="art-note mint">
+     <p><b>Разница между 396,55 ₽ и 247,59 ₽</b> показывает, сколько в среднем забирают возвраты. При выкупе 50% средняя прибыль на заказ упадёт до 148,28 ₽, поэтому в товарах с примеркой долю выкупа нужно проверять особенно внимательно. А если цена опустится ниже 719,42 ₽, каждый выкупленный заказ будет убыточным ещё до возвратов.</p>
+    </div>
+    <p>Для грубого планирования бюджета можно умножить 247,59 ₽ на ожидаемое число оформленных заказов. Но это прогноз, а не гарантия: тарифы, цена и доля выкупа могут измениться. Хочешь проверить несколько сценариев? Можно <a href="../kalkulyator-yunit-ekonomiki-wb-ozon.html">посчитать прибыль в калькуляторе</a> с разной ценой, себестоимостью и долей выкупа и выбрать вариант с запасом прочности.</p>
+   </section>
+
+   <section id="excluded">
+    <h2>Что не учитывает калькулятор</h2>
+    <p>Расчёт выше упрощённый. Он не учитывает хранение, штрафы, НДС и индивидуальные тарифы площадки. В нём также нет стоимости денег, замороженных в партии, и возможных расходов на брак. Он подходит для быстрой проверки гипотезы и сравнения вариантов, но не для бухгалтерской отчётности. Поэтому не превращай одну цифру в окончательный финансовый план.</p>
+    <p>Чтобы проверить свой товар, открой <a href="../kalkulyator-yunit-ekonomiki-wb-ozon.html">бесплатный онлайн-калькулятор юнит-экономики</a>, подставь ставки из личного кабинета и заложи небольшой запас на изменения тарифов. Если прибыль после расчёта получается маленькой, лучше сначала пересмотреть цену или себестоимость, а уже потом запускать рекламу.</p>
+   </section>
+
+   <div class="art-cta" id="product">
+    <h2>Где взять готовую модель: набор «Конвейер карточек 2027»</h2>
+    <p>Когда товаров становится больше, ручные расчёты начинают отнимать время. В набор «Конвейер карточек 2027» входят полный Excel-калькулятор юнит-экономики на 11 листов (отдельный расчёт для Wildberries и Ozon, скидки, ДРР, возвраты и налоги), 60 промптов для нейросети и чек-лист аудита карточки.</p>
+    <p>Набор стоит 299 ₽. Сначала можно скачать бесплатное демо из 5 промптов и мини-чек-лист. Гарантия простая: если файлы не откроются, верну деньги.</p>
+    <a class="btn mint" href="../free/konveyer-2027-demo.pdf" download>Скачать демо бесплатно</a>
+    <a class="btn coral" href="https://t.me/longerTM?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%BD%D0%B0%D0%B1%D0%BE%D1%80%20%C2%AB%D0%9A%D0%BE%D0%BD%D0%B2%D0%B5%D0%B9%D0%B5%D1%80%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%87%D0%B5%D0%BA%202027%C2%BB%20%D0%B7%D0%B0%20299%20%E2%82%BD." target="_blank" rel="noopener">Забрать набор за 299 ₽</a>
+    <p style="margin-top:12px;font-size:14.5px;color:#CFC8F5">Оплата по СБП, файлы приходят в Telegram. Если файлы не откроются — верну деньги. <a href="../index.html" style="color:#FFC83D">Посмотреть состав набора</a>.</p>
+   </div>
+
+   <section id="faq" class="faq-block">
+    <h2>Частые вопросы</h2>
+    <details>
+     <summary>Чем юнит-экономика отличается от прибыли магазина?</summary>
+     <p>Юнит-экономика показывает результат одного товара или заказа. Прибыль магазина складывается из всех товаров, постоянных расходов, налогов и других доходов и расходов.</p>
+    </details>
+    <details>
+     <summary>Почему Wildberries и Ozon лучше считать отдельно?</summary>
+     <p>У площадок разные комиссии, логистика, акции и правила возвратов. Один и тот же товар может быть прибыльным на одной площадке и убыточным на другой, поэтому тарифы подставляй из личного кабинета.</p>
+    </details>
+    <details>
+     <summary>Какая маржа считается нормальной?</summary>
+     <p>Универсальной нормы нет. Она зависит от категории, оборачиваемости, доли выкупа и модели бизнеса. Смотри не на красивый процент, а на то, хватает ли прибыли на обязательные расходы и развитие.</p>
+    </details>
+    <details>
+     <summary>Что делать, если расчёт получился минусовым?</summary>
+     <p>Проверь цену, себестоимость и долю выкупа. Иногда помогает поднять цену, найти поставщика дешевле, уменьшить габариты упаковки или отказаться от товара. Скидка и реклама при отрицательной юнит-экономике только ускоряют убыток.</p>
+    </details>
+   </section>
+  </article>
+
+  <aside class="art-side">
+   <div class="side-card">
+    <h3>Бесплатная демо-версия</h3>
+    <p>5 промптов из 60 и мини-чек-лист на 10 пунктов. PDF, 7 страниц.</p>
+    <a class="btn mint" href="../free/konveyer-2027-demo.pdf" download>Скачать демо</a>
+    <small>Без регистрации и почты</small>
+   </div>
+   <div class="side-card">
+    <h3>Конвейер карточек 2027</h3>
+    <p>60 промптов для нейросети, калькулятор юнит-экономики на 11 листов и чек-лист аудита на 24 пункта.</p>
+    <a class="btn coral" href="https://t.me/longerTM?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%BD%D0%B0%D0%B1%D0%BE%D1%80%20%C2%AB%D0%9A%D0%BE%D0%BD%D0%B2%D0%B5%D0%B9%D0%B5%D1%80%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%87%D0%B5%D0%BA%202027%C2%BB%20%D0%B7%D0%B0%20299%20%E2%82%BD." target="_blank" rel="noopener">Забрать за 299 ₽</a>
+    <small>Оплата по СБП, файлы в Telegram. Не откроются — верну деньги</small>
+   </div>
+   <div class="side-card">
+    <h3>Бесплатный калькулятор</h3>
+    <p>Посчитай прибыль, маржу и безубыточную цену онлайн. Без регистрации.</p>
+    <a class="btn" href="../kalkulyator-yunit-ekonomiki-wb-ozon.html">Открыть калькулятор</a>
+    <small>Считает прямо в браузере</small>
+   </div>
+   <div class="side-card">
+    <h3>Разделы статьи</h3>
+    <ul class="side-list">
+     <li><a href="#what">Что такое юнит-экономика</a></li>
+     <li><a href="#data">Какие данные понадобятся</a></li>
+     <li><a href="#formulas">Формулы</a></li>
+     <li><a href="#example">Пример с цифрами</a></li>
+     <li><a href="#excluded">Что не учитывает калькулятор</a></li>
+     <li><a href="#product">Готовая модель в Excel</a></li>
+     <li><a href="#faq">Частые вопросы</a></li>
+    </ul>
+   </div>
+  </aside>
+ </div>
+</main>
+
+<footer class="site-footer">
+ <div class="wrap">
+  <div class="foot-top">
+   <a class="logo" href="../index.html" aria-label="Цех карточек, на главную">
+    <span class="mark">27</span>
+    <span class="lt">Цех карточек<small>издание 2027</small></span>
+   </a>
+   <nav class="foot-links" aria-label="Навигация в подвале">
+    <a href="../index.html#demo">Демо</a>
+    <a href="../index.html#inside">Что внутри</a>
+    <a href="../index.html#handmade">Кто делал</a>
+    <a href="../index.html#faq">Вопросы</a>
+    <a href="../kalkulyator-yunit-ekonomiki-wb-ozon.html">Калькулятор</a>
+    <a href="../kak-proverit-kartochku-wb.html">Аудит карточки</a>
+    <a href="../stati/kak-poschitat-yunit-ekonomiku-wb-ozon.html">Статья о юнит-экономике</a>
+    <a href="https://t.me/tsekh_kartochek" target="_blank" rel="noopener">Telegram-канал</a>
+   </nav>
+  </div>
+  <p class="disclaimer">Цифровой товар. Если файлы не открываются, верну оплату. Цифры комиссий, тарифов и примеры расчетов условные, даны для обучения; актуальные значения проверяй в личном кабинете и правилах площадок. Использование промптов не гарантирует рост продаж. Независимый продукт: не является официальным материалом Wildberries или Ozon и не одобрен ими. Личная лицензия: пользуйся сам, перепродавать файлы нельзя.</p>
+  <div class="copyright"><span>© 2027 Цех карточек</span><span>Конвейер карточек 2027 · личная лицензия v1.0</span></div>
+ </div>
+</footer>
+
+<div class="mobile-cta" aria-label="Быстрая покупка">
+ <div class="mc-price"><b>299 ₽</b><small><s>490 ₽</s> · за весь набор</small></div>
+ <a class="btn" href="https://t.me/longerTM?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C%20%D0%BD%D0%B0%D0%B1%D0%BE%D1%80%20%C2%AB%D0%9A%D0%BE%D0%BD%D0%B2%D0%B5%D0%B9%D0%B5%D1%80%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%87%D0%B5%D0%BA%202027%C2%BB%20%D0%B7%D0%B0%20299%20%E2%82%BD." target="_blank" rel="noopener">Забрать в Telegram</a>
+</div>
+</body>
+</html>
