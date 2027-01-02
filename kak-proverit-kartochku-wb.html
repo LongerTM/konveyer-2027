@@ -62,9 +62,17 @@
 .faq-block summary{cursor:pointer;font-family:var(--head);font-weight:700;font-size:17px;list-style:none}
 .faq-block summary::-webkit-details-marker{display:none}
 .faq-block details p{font-size:16px;margin-top:8px}
-@media(max-width:980px){.art-layout{grid-template-columns:1fr}.art-side{position:static;order:-1}}
-@media(max-width:640px){.art-hero{padding-top:28px}.art-body p,.art-body ul,.art-body ol{font-size:16px}}
-footer.site-footer .foot-top{border-top:2.5px solid var(--navy)}
+@media(max-width:980px){
+ .art-layout{display:flex;flex-direction:column;align-items:stretch;gap:24px}
+ .art-side{display:contents}
+ .art-body{order:0;min-width:0}
+ .art-side .side-card{min-width:0}
+ .art-side .side-card:nth-child(3){order:-1}
+ .art-side .side-card:nth-child(1),.art-side .side-card:nth-child(2){display:none}
+ .side-list li{margin:0}
+ .side-list a{display:block;padding:8px 0}
+}
+@media(max-width:640px){.art-hero{padding-top:28px}.art-body p,.art-body ul,.art-body ol{font-size:16px}.art-cta{padding:22px 18px}.art-cta .btn{width:100%;margin-right:0;white-space:normal;text-align:center;padding-left:14px;padding-right:14px;font-size:clamp(14px,4.3vw,16px)}}
 </style>
 <script type="application/ld+json">
 {
@@ -74,7 +82,7 @@ footer.site-footer .foot-top{border-top:2.5px solid var(--navy)}
  "description": "Пошаговый аудит карточки Wildberries по шести зонам: заголовок, первое фото, инфографика, описание, цена, отзывы. 24 пункта на 30 минут.",
  "image": "https://longertm.github.io/konveyer-2027/images/cover_1280x720.png",
  "datePublished": "2027-01-01",
- "dateModified": "2027-01-01",
+ "dateModified": "2027-01-02",
  "inLanguage": "ru",
  "author": {"@type": "Organization", "name": "Цех карточек"},
  "publisher": {"@type": "Organization", "name": "Цех карточек"},
@@ -113,7 +121,6 @@ footer.site-footer .foot-top{border-top:2.5px solid var(--navy)}
 <main class="wrap">
  <div class="art-hero">
   <div class="crumbs"><a href="index.html">Главная</a> · Статьи · Аудит карточки WB</div>
-  <span class="eyebrow">чек-лист аудита</span>
   <h1>Как проверить карточку товара на Wildberries за 30 минут</h1>
   <p class="lead">Карточка может быть красивой и всё равно не продавать: покупатель не понимает выгоду за первую секунду, не находит ответ на вопрос или уходит к конкуренту с более понятной ценой. Ниже спокойный чек-лист из 24 пунктов по шести зонам. Проходи по порядку, отмечай «да/нет» и исправляй сначала провалы в первых трёх блоках.</p>
  </div>

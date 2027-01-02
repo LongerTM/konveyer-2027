@@ -76,7 +76,7 @@
     });
     dialog.addEventListener('close', () => {
       document.documentElement.style.overflow = '';
-      img.src = '';
+      img.removeAttribute('src');
     });
   }
 })();
